@@ -1,0 +1,1260 @@
+Escala de Clima Intergeracional no Local de Trabalho
+(WICS): Um instrumento de medida de autorrelato
+idade no local de trabalho
+SCOTT P. REI1* E FRED B. BRYANT2
+1Departamento de Psicologia, Universidade de Shenandoah, Winchester, Virgínia, EUA. 2Departamento de Psicologia, Universidade de Loyola, Chicago, Illinois, EUA. Resumo A Escala Climática Intergeracional do Local de Trabalho (WICS) foi concebida para medir as atitudes dos trabalhadores e por
+a criação de postos de trabalho sobre trabalhadores de diferentes idades no local de trabalho. No Estudo 1, foi desenvolvida uma medida inicial de 18 itens.
+Oped, refletindo cinco subescalas: Contato Intergeracional, Local de Trabalho Retenção Intergeracional, Positivo
+Afeto Intergeracional, Inclusão Geracional no Local de Trabalho e Falta de Estereótipos Geracionais. As pontuações nas cinco subescalas do WICS foram ligadas à orientação no local de trabalho, às opiniões sobre os trabalhadores mais velhos e
+satisfação no trabalho.
+
+No Estudo 2, os itens e subescalas da WICS foram ainda mais refinados e as relações da subescala
+com construtos semelhantes foram explorados via modelagem de equações estruturais. No estudo 3, a
+a amostra de versos foi utilizada para apoiar critério, incremental, discriminante e validade externa. Provas su...
+porta o uso do WICS como medida multidimensional válida e confiável de uma organização
+clima intergeracional. Copyright © 2016 John Wiley & Sons, Ltd. Palavras-chave: ageísmo; desenvolvimento de escala; satisfação dos funcionários; discriminação etária; orientação
+Descritos em termos como “onda etária”(Dychtwald, 1990), “tsunami prateado”(Administração da Segurança Social, 2008), e
+“Elder boom”(Terry, 2002), o impacto do aumento contínuo e drástico do número de adultos com mais de 65 anos não pode ser
+subestimado.
+
+Como Baby Boomers (pessoas nascidas entre 1946 e 1964) idade, a proporção de americanos idade 65+
+aumento de 14,5% em 2014 para 20,6% em 2030 (Colby & Ortman, 2014). Consequentemente, a participação de mais de 65 trabalhadores
+a taxa, que foi de 17,4% em 2010, deverá aumentar para 22,6% até 2020 (Bureau of Labor Statistics, 2012). A idade no local de trabalho
+Dado que muitas pessoas nascidas antes de Baby Boomers permanecem na força de trabalho, até quatro gerações de adultos
+pode ser encontrado trabalhando juntos em alguns locais de trabalho: Tradicionalistas (nascido antes de 1945), Baby Boomers (nascido
+1946-1964), Geração X (nascido em 1965-1980) e Geração Y ou Millenials (nascido após 1980).
+
+Com múltiplos por...
+Perspectivas, estilos de comunicação e visões de mundo coexistentes no mesmo ambiente, os funcionários podem recorrer a
+estereotipagem como forma de caracterizar seus colegas de trabalho (Bal, Reiss, Rudolph, & Baltes, 2011; Fritzsche & Marcus,
+2013; Kite & Wagner, 2002; Ng & Feldman, 2012; Posthuma & Campion, 2009; Rudolph & Zacher, 2015; Walker,
+1999). Enquanto estereótipos baseados em gênero, raça, etnia ou orientação sexual recebem mais atenção, baseada na idade
+a estereotipagem — isto é, o ageismo (Palmore, 1999) — e o preconceito e a discriminação que o acompanham, é uma questão crítica
+no local de trabalho e na sociedade em geral.
+
+Palmore (1999) chama-lhe o terceiro "ismo" crucial da nossa sociedade (juntamente com o racismo
+e sexismo), mas também apontou que o ageísmo é distinto da gerontofobia (i.e., o medo de envelhecer) ou um
+ódio aos idosos: “o envelhecimento é preconceito ou discriminação contra ou a favor de uma faixa etária” (Palmore, 1972, p. 4). * Correspondência a: Scott P. King, Departamento de Psicologia, Universidade de Shenandoah, Winchester, Virgínia, EUA. E-mail: sking4@su.edu
+Copyright © 2016 John Wiley & Sons, Ltd. Recebido em 19 de agosto de 2014
+Revisado 22 abril 2016, aceito 25 maio 2016
+Jornal de Comportamento Organizacional, J. Organize. Behav.38, 124–151 (2017)
+Publicado em 14 julho 2016 em Wiley Online Library (wileyonlinelibrary.com) DOI: 10.1002/job.2118
+Artigo de Investigação
+
+Pesquisadores documentaram inúmeros efeitos negativos do envelhecimento para idosos, incluindo a tendência
+para os candidatos mais velhos serem menos propensos a ser contratados ou promovidos do que candidatos mais jovens igualmente qualificados (Avolio &
+Barrett, 1987; Bendrick, Brown, & Wall, 1999; Britton & Thomas, 1973; Haefner, 1977; Rosen & Jerdee, 1976). Os trabalhadores mais idosos também podem ser desfavorecidos, em comparação com os trabalhadores mais jovens, quando se deslocam para carreiras de transição (Fritzsche &
+Marcus, 2013). O envelhecimento tem efeitos prejudiciais não monetários nos próprios idosos. Por exemplo,
+nicando com os idosos, as pessoas às vezes usam linguagem paternalista, ou falam muito alto ou lentamente.
+
+Tal com...
+as municações podem corroer a auto-estima e a autoeficácia por parte dos idosos, o que pode
+quaisquer estereótipos que o orador teve em primeiro lugar (Harwood, Williams, & Williams, 1998; Ryan, Hamilton,
+& Ver, 1994). Ao longo do tempo, os idosos que encontram estereótipos negativos relacionados à idade experimentam psicolog
+alterações físicas e fisiológicas, incluindo piora da memória, desempenho cognitivo, autoeficácia, caligrafia,
+respostas ao estresse cardiovascular e auditivo (Levy, 1996, 2000, 2003; Levy, Ashman, & Dror, 1999;
+Levy, Slade, & Gill, 2006; Levy, Slade, Kunkel, & Kasl, 2002).
+
+A este respeito, a idade mostra uma semelhança com outros
+preconceitos, como o racismo e o sexismo, através do conceito de ameaça estereotipada (Steele & Aronson, 1995):
+grupo-alvo é sensibilizado para estereótipos sobre si mesmos, eles são ameaçados pela chance que eles vão suportar
+esses estereótipos, e seu desempenho sofre como resultado. Por exemplo, Hess, Auman, Colcombe e Rahhal
+(2003) mostraram que projetar estereótipos negativos em uma pessoa idosa leva à diminuição do desempenho da memória. Pesquisas sobre os efeitos do envelhecimento em adultos mais jovens são escassas (Rudolph & Zacher, 2015), embora Abrams,
+Eilola, e Swift (2009), Abrams, Russell, Vauclair, e Swift (2011), e Sweiry e Willitts (2012) incluem
+adultos mais jovens como alvos de discriminação etária em estudos mais amplos sobre o envelhecimento na Europa.
+
+Duncan e Loretto (2004)
+verificou-se que os trabalhadores das faixas etárias mais jovens e mais velhas eram mais propensos a ter tido
+discriminação no Reino Unido, sendo os trabalhadores mais jovens o alvo de atitudes negativas e
+negligenciado para a promoção. Embora não se concentre especificamente nos estereótipos sobre os trabalhadores mais jovens, numa meta-
+análise, Bal et al. encontrou uma tendência consistente para perceber que os empregados mais jovens são menos confiáveis do que os mais velhos
+empregados. Tendo em conta o aumento do número de idosos na mão-de-obra e o aumento do número de trabalhadores,
+potencial para que várias gerações de trabalhadores interajam diariamente entre si, é importante
+tentar diminuir a presença e o impacto das atitudes etários no local de trabalho. Um primeiro passo em direção a esse objetivo é determinar a extensão das atitudes ageistas no local de trabalho.
+
+Dados nacionais sobre o emprego
+os assentamentos de discriminação fornecem uma ampla estimativa financeira do e
+mas se uma organização individual quer eliminar o ageísmo em seu ambiente imediato, a atenção deve ser
+dada a dinâmica intergeracional dentro dessa organização ou local de trabalho (Lyons & Kuron, 2014; Posthuma & Cam-
+pion, 2009; Posthuma & Guerrero, 2013). Essas dinâmicas, percebidas pelos próprios empregados, compreendem um
+clima psicológico da organização (Baltes, Zhdanova, & Parker, 2009), ou neste caso, clima intergeracional.
+
+Embora escassa em comparação com a medida do sexismo e racismo (Nelson, 2002; North & Fiske, 2012),
+a literatura sobre a mensuração do ageismo inclui um punhado de instrumentos validados para mensurar atitudes e
+comportamentos em relação aos idosos, como o Diferencial Semântico Envelhecido (ASD; Rosencranz & McNevin, 1969),
+Fraboni Scale of Ageism (FSA; Fraboni, Saltstone, & Hughes, 1990), the Relating to Idoso People Evaluation scale
+(ROPE; Cherry & Palmore, 2008), ou a escala de Sucessão, Identidade e Consumo (SIC; North & Fiske, 2013),
+e até mesmo uma medida de estereótipos sobre trabalhadores mais velhos com a Escala de Atitudes para com os Trabalhadores Idosos (AOWS;
+Gringart, Helmes, & Speelman, 2013).
+
+No entanto, poucas pesquisas têm abordado atitudes em relação aos trabalhadores de avareza
+de idades (Perry, Hanvongse, & Casoinic, 2013), nem tem sido desenvolvida uma ferramenta para medir
+Dinâmica geracional.
+North e Fiske (2012), ao discutirem a tensão intergeracional como raiz do ageísmo, apontam que os trabalhadores mais jovens
+podem ser estereotipados de forma semelhante aos trabalhadores mais velhos, e argumentam para que os pesquisadores ampliem sua perspectiva sobre o e
+incluir todos os grupos etários. A escala SIC (North & Fiske, 2013) é uma tentativa inicial notável de medir o ageismo
+a partir dessa perspectiva intergeracional ampliada, ainda não aborda a dinâmica intergeracional no âmbito da organização.
+ções.
+
+Como North e Fiske apontam, grande parte da lógica para as teorias tradicionais do ageismo baseia-se na idéia de mais velho
+pessoas existentes na periferia da sociedade moderna, onde as pessoas mais jovens podem evitar o contacto com e dissociar
+Eles. Este pressuposto de invisibilidade, no entanto, tornar-se-á cada vez mais insustentável à medida que a idade acima referida
+INTERGERACIONAL DE TRABALHO CLIMATE 125
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+os dados demográficos continuam a mudar nos Estados Unidos, especialmente no local de trabalho. Com mais Baby Boomers em...
+a idade de reforma tradicional, mas continuando a trabalhar, e Millenials que compreende a maior geração da
+força de trabalho (Meister & Willyerd, 2010), o estudo do clima intergeracional requer atenção. O presente estudo propõe fornecer uma medida do clima intergeracional de uma organização, arraigado na necessidade
+para a exploração de variáveis moderadoras de efeitos mistos da diversidade etária. Diversidade etária, como outros tipos de diversidade
+laços, podem ter resultados positivos e negativos em equipes e organizações (Horwitz & Horwitz, 2007).
+
+Pode.
+, que conduzam a uma melhor tomada de decisão, produtividade e criatividade, devido a uma maior variedade de competências dos trabalhadores e
+fundamentos (van Knippenberg & Schippers, 2007), mas por outro lado, poderia desencadear processos de categorização social
+enfatizando a formação de subgrupos e os processos de falha e discriminação baseados na idade (Kunze, Boehm, &
+Bruch, 2011).
+Processos e contextos que afetam a extensão e a valência dos impactos da diversidade etária no desempenho organizacional
+os resultados são uma área crescente de pesquisa, com Kunze e Boehm (2013, 2015) destacando a necessidade de um aumento da
+a atenção às variáveis organizacionais, tais como as práticas de FC com inclusão da idade ou o aumento da ênfase na idade positiva.
+o clima de diversidade, propondo que tais etapas possam ajudar a negar efeitos negativos.
+
+Perspectivas sobre variáveis organizacionais
+como estes poderiam ser adquiridos com uma ferramenta que avaliasse vários aspectos do clima intergeracional de um local de trabalho. À nossa
+o conhecimento, instrumento validado para mensurar tais percepções, não existe, até este ponto. Nos últimos anos, tem-se dedicado mais atenção às diferenças geracionais no local de trabalho, tanto na sociedade como no
+grande e em trabalhos acadêmicos (por exemplo, Twenge, Campbell, Hoffman, & Lance, 2010), mas pesquisa de uma organização
+A perspectiva tem sido escassa (Joshi, Dencker, & Franz, 2011), e é extremamente necessária (Thomas, Hardy, Cutcher, &
+Ainsworth, 2014). Livros de imprensa popular sobre “gerir os milênios” (por exemplo, Espinoza, Ukleja, & Rusch, 2010) ou
+“gerir o trabalhador mais velho” (por exemplo, Cappelli & Novelli, 2010) proliferaram.
+
+De uma perspectiva acadêmica, Joshi
+e colegas (Dencker, Joshi, & Martocchio, 2008; Joshi et al., 2011; Joshi, Dencker, Franz, & Martocchio, 2010)
+defenderam tentativas mais nuanceadas de definir e examinar os efeitos das diferenças geracionais dentro
+organizações. Eles teorizam que os trabalhadores formam contratos psicológicos a partir de identidades geracionais compartilhadas, e
+quando esses contratos são violados, os efeitos negativos no ambiente de trabalho resultam. Joshi et al. (2011) ressaltam a importância
+de relações intergeracionais intraorganizacionais positivas baseadas na reciprocidade e beneficência. Em uma revisão abrangente das diferenças geracionais no local de trabalho, Lyons e Kuron (2014) recomendam Joshi
+trabalhar como um importante ponto de partida para futuras pesquisas nesta área.
+
+No entanto, nenhum instrumento multifacetado foi
+desenvolvido para mensurar dinâmicas relacionadas à idade sob uma perspectiva organizacional. Com tal instrumento, organiza...
+As acções poderiam avaliar os níveis de envelhecimento intergeracional nos seus locais de trabalho e depois abordá-los. Dada a mudança
+a dinâmica geracional do local de trabalho, o potencial de conflito intergeracional é grande, assim como a possibilidade de
+para o crescimento (North & Fiske, 2012), e organizações voltadas para o futuro poderiam capitalizar sobre esta maior diversidade etária
+incentivando o contacto cooperativo e a transmissão de conhecimentos entre gerações. A presente pesquisa
+O objetivo do presente estudo é desenvolver e validar uma nova ferramenta, a Workplace Intergenerational Climate Scale
+(WICS), medir elementos de um clima intergeracional positivo num local de trabalho.
+
+Avaliamos a medida va-
+de acordo com Cronbach e Meehl (1955) “rede nomológica” e suas elaborações por
+Loevinger (1957); Clark e Watson (1995), e Bryant (2000). No Estudo 1 da presente pesquisa, o
+a análise de tor é utilizada para estabelecer subescalas do instrumento proposto. No Estudo 2, estas subescalas são avaliadas
+no que diz respeito às validações critério, convergente e discriminante. No Estudo 3, o critério externo do instrumento,
+as validações crementais e discriminantes são reforçadas. O instrumento de medida proposto destina-se a medir as atitudes em função da idade no local de trabalho, seguindo o
+padrão afetivo-comportamental-cognitivo construção de atitudes (Eagly & Chaiken, 1998), que recente bolsa
+mostrou aplicar-se ao ageismo (Bal et al., 2011).
+
+Além desse componente atitudinal tripartido, avaliamos a pos-
+itividade do ambiente de trabalho em relação a trabalhadores de diferentes idades através da inclusão auto-referida e
+126 S. P. KING E F. B. B. BRYANT
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+Amizade. Tornar o instrumento viável no contexto de uma força de trabalho multigeracional e não apenas uma medida
+de preconceitos contra as gerações mais velhas, deve avaliar atitudes em relação às gerações mais jovens e mais velhas. A
+O WICS foi desenhado para avaliar cinco subescalas inter-relacionadas (Lack of Generational Stereotypes (LGS), Positive Inter-
+Afecto geracional (PIA), Contacto Intergeracional (IC), Inclusão Geracional no Local de Trabalho (WGI) e
+eral Amizade relacionada com a idade (GAF), cuja lógica e conteúdo são explicados abaixo. Estudo 1
+Após o estabelecimento da validade de conteúdo, examinando distribuições de resposta, correlações item-total e média interitem
+correlações, subescalas foram testadas através de análise fatorial exploratória.
+
+Método
+Conceptualização do conjunto de itens iniciais
+Uma equipe multidisciplinar de especialistas em envelhecimento e desenvolvimento da força de trabalho no Instituto Mather LifeWays sobre envelhecimento
+(Evanston, Illinois) gerou todos os itens no WICS. A equipe de especialistas foi composta por um psicólogo social, sociólogo,
+Gerontologista, antropólogo e profissional de recursos humanos. O psicólogo social (o primeiro autor deste pa-
+per) e o sociólogo estavam se aproximando da conclusão de seus respectivos programas de doutorado. O gerontologista e antropol...
+cada um tinha obtido doutorado e possuía mais de 20 anos de experiência em seus campos. O humano
+os recursos profissionais estavam na área há mais de 30 anos, com mestrado em Ciências em Recursos Humanos
+e Relações Industriais.
+
+Com exceção dos itens abaixo baseados na FSA, a equipe de especialistas brainstormed
+itens baseados numa revisão da literatura comercial sobre as diferenças de geração no local de trabalho (por exemplo, DiRomualdo, 2006;
+Larson, 2008), e literatura acadêmica em torno de idade, idade-diversidade clima, dinâmica intergeracional, e pré-j
+redução de udice (por exemplo, hipótese de contato e pesquisa de identidade intragrupo comum). Os itens foram escritos com base em
+DeVellis (2003) diretrizes para a construção de testes eficazes. Além de seis itens baseados em FSA, a equipe criou 17
+itens relacionados com contato cooperativo, inclusividade e simpatia (todos descritos abaixo).
+
+Enquanto item típico
+práticas de geração envolvem a criação de um grande número de itens que podem ser mais
+a escala relativamente curta, porque deveria ser incluída como parte de um inquérito maior
+sobre vários tópicos (ver Procedimento).
+Falta de Estereótipos Geracionais e subescalas Positivas de Afetação Intergeracional
+Uma medida amplamente utilizada do ageismo geral é a ASF (Fraboni et al., 1990). Fraboni e seus colegas demonstraram que
+validade e fiabilidade e ofereceu uma estrutura inicial de três factores, que desde então foi refinada pela Rupp,
+Vodanovich e Crede (2005). A escala envolve componentes cognitivos e afetivos do ageismo, portanto, prov
+— dois terços da construção afetiva-comportamental-cognitiva tripartida (Eagly & Chaiken, 1998).
+
+Ele
+tem sido utilizado em muitos estudos medindo o viés de idade, incluindo aqueles envolvendo variáveis como sexo (Kalavar,
+2001) e formação em sensibilização para o envelhecimento (por exemplo, Aosved, Long, & Voller, 2009). Devido à sua popularidade no campo
+como medida confiável e válida do ageismo, foram utilizados como base para a LGS itens modificados da FSA e
+subescalas PIA do WICS. A equipe de especialistas escolheu seis itens que poderiam ser modificados para atender aos propósitos da WICS. Fraseando no FSA ques...
+As referências aos “velhos” foram mudadas para “co-trabalhadores fora da minha geração”. Os três primeiros itens do WICS
+compõem a subescala LGS, que mede componentes cognitivos de atitudes intergeracionais. Incluindo um mea...
+certeza da ausência de estereótipos é vital para uma escala que avalie um clima intergeracional positivo,
+INTERGERACIONAL DE TRABALHO CLIMATE 127
+Copyright © 2016 John Wiley & Sons, Ltd. J.
+
+Organizar. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+a disseminação de informações em vez de heurísticas tem se mostrado repetidamente fundamental para a redução do preconceito.
+(por exemplo, Brewer, 1996). Os três últimos itens foram a subescala PIA. Os respondentes indicaram sua concordância com
+cada item usando uma escala de 4 pontos (“Desconcordar fortemente” para “Concordar forte”). Essa subescala enfatiza como o re-
+espondent sente-se em relação à interação com pessoas de diferentes gerações, cuja positividade é vital em um - Não.
+contexto zacional (Joshi et al., 2011; Thomas et al., 2014). subescala de contato intergeracional
+Embora os itens da ASF tenham sido modificados para avaliar os componentes cognitivos (estereótipos) e afetivos das atitudes, novos
+foram criados itens para mensurar aspectos comportamentais das atitudes frente a outras gerações.
+
+A subescala CI do WICS
+foi projetado para avaliar comportamentos através do exame do grau de interação existente entre colegas de trabalho de diferentes
+gerações, com base em pesquisas sobre a hipótese de contato (Allport, 1954), a ideia de que o contato cooperativo sob
+certas condições reduzem o preconceito.
+As condições de moderação necessárias para que o contacto seja eficaz na redução do preconceito incluem a igualdade de estatuto.
+Entre os grupos, a partilha de objectivos comuns, a cooperação entre os grupos, e o apoio da lei, dos costumes, ou
+thorities (Allport, 1954; Dovidio, Gaertner, & Kawakami, 2003). Tendo essas condições em mente, a equipe de especialistas
+gerou seis itens para medir o contato cooperativo. Esses itens também refletem comportamentos, um componente necessário do
+modelo atitudinal de tripartite.
+
+Como os itens medem comportamentos, os entrevistados foram convidados a
+cate a frequência que eles tinham engajado em cada comportamento usando uma escala de 5 pontos (“Nunca,” “Raramente,” “Alguns,” “Muitas vezes,”
+“Muitas vezes”).
+subescala de inclusão geracional no local de trabalho
+Quando membros de um grupo podem reclassificar membros de um grupo em uma categoria maior que se engloba
+além disso, cria-se uma identidade compartilhada, levando ao aumento da interdependência e menor viés em relação aos
+& Dovidio, 2000). Trabalhadores mais velhos sendo vistos favoravelmente como partes de um grupo vai contra a invisibilidade orientada dez-
+sion que pode existir se adultos mais jovens desejarem dissociar-se de um grupo mais velho (North & Fiske, 2012).
+
+Desenvolver uma identidade intergrupo comum pode ser crucial para o sucesso da reorganização corporativa (Gaertner, Dovidio, &
+Bachman, 2001), e a criação de um modelo de identidade comum entre grupos através do contacto cooperativo pode ser o melhor
+Proach para combater o racismo num local de trabalho (Probst & Johns, 2002). Devido a esta importância de um
+como indicador de um clima intergeracional positivo, a equipe de especialistas gerou oito itens para o
+a inclusão geracional no local de trabalho. Assim como nas subescalas LGS e PIA, os entrevistados foram
+pediu para indicar a sua concordância com cada item na subescala WGI usando um ponto de 4 (“Discordo fortemente” para
+Escala “Concordo forte”).
+
+subescala de amizade relacionada com a idade geral
+Cada item da subescala WGI focou em crenças pessoais utilizando as palavras “I” ou “meu”, tornando-o específico para
+A experiência do entrevistado em relação a ela ou ao seu local de trabalho específico. A fim de também julgar as crenças mais amplas, globais sobre mais velhos
+trabalhadores, a equipe de especialistas gerou três itens que compõem a subescala GAF. Mais uma vez, os entrevistados foram convidados a
+indicar o seu acordo com cada item utilizando uma escala de 4 pontos (“Desconcordar fortemente” para “Concordar fortemente”). Participantes
+Os participantes da pesquisa do Estudo 1 consistiram em 256 funcionários de uma organização sem fins lucrativos
+ções. A amostra foi em grande parte (73%) do sexo feminino.
+
+As idades exactas não foram obtidas, mas os participantes foram relativamente
+videados em todas as faixas etárias: 43 participantes (17%) eram menores de 30; 40 participantes (15,6%) tinham idade entre 31 e 40 anos; 63
+os participantes (24,6%) tinham idade entre 41 e 50 anos; 66 participantes (25,8%) tinham idade entre 51 e 60 anos; 28 participantes (10,9%) tinham 61 anos ou mais,
+128 S. P. REI E F. B. B. BRYANT
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+e 16 (6,3%) não relataram sua idade. A amostra também foi relativamente uniformemente dividida em anos de serviço com seus
+empregador: 47 participantes tinham sido empregados menos de 6 meses; 34 durante 6–12 meses; 61 durante 1–3 anos; 40 durante 3–
+6 anos; 41 para 6-10 anos; 23 para 10-20 anos, 5 para mais de 20 anos, e 5 não relatou seus anos de serviço. Procedimento
+O WICS inicial de 23 itens foi administrado a uma amostra piloto de uma organização sem fins lucrativos como parte de um estudo maior
+no que diz respeito à satisfação no trabalho dos trabalhadores, ao envelhecimento no local de trabalho, às opções de reforma e às questões de cuidados. A orgá...
+os departamentos de marketing e recursos humanos da nization ajudaram na distribuição do inquérito aos funcionários
+várias localidades, incluindo centros comunitários, residências de idosos e sede do escritório.
+
+Participantes recebidos
+nenhuma compensação direta para completar a pesquisa, mas foram inseridos em um sorteio para ganhar um dos cinco prêmios no valor
+Cerca de 100 dólares cada. Para determinar a variável independente da tutoria, foi solicitado aos participantes que respondessem
+“sim” ou “não” à pergunta:“Você orienta algum de seus colegas de trabalho? “
+Resultados
+Avaliação psicométrica
+Distribuição de respostas
+As distribuições de resposta ao item foram avaliadas de acordo com os critérios de Clark e Watson (1995), em que itens
+quase todos os participantes respondem da mesma forma deve ser considerado para eliminação. Embora nenhum item tenha sido altamente
+distorcido ou desequilibrado, um item da subescala LGS, “Co-trabalhadores fora da minha geração não estão interessados em
+fazer amigos fora de sua geração,” foi indiscutivelmente desequilibrado, com 69,9% dos entrevistados respondendo“ Des...
+Concordo”.
+
+Entretanto, esse item foi retido, aguardando suas correlações com outros itens e escore total da WICS.
+Consistência interna
+A análise da confiabilidade da escala total mostrou que o alfa de Cronbach era de 0,87, acima do
+recomendação da mãe de .80, que se baseia nas diretrizes gerais de Nunnally (1978). Clark e Watson argumentam que
+demonstrar unidimensionalidade e homogeneidade são aspectos mais importantes da consistência interna do que coeffi - Não.
+cient alfa, e que a correlação interitem média deve ser o foco da análise. Em nossa amostra, a média
+a correlação interitem das respostas do WICS foi de 0,24, que caiu no intervalo recomendado por Clark e Watson de 0,15-,50. Clark e Watson recomendam o mesmo intervalo como diretriz para correlações interitens individuais. Par
+foram calculadas correlações interitens para todos os itens da WICS.
+
+Itens correlacionando com outros itens no intervalo desejado
+mais de 55% do tempo (pelo menos 13 correlações interitens entre .15 e .50) foram mantidas. Cinco itens fizeram
+não atender a esse critério e, portanto, foram eliminados da escala, resultando em uma escala de 18 itens com média de
+correlação interitem de .28 e coeficiente alfa de .86. A eliminação desses cinco itens resultou na hipótese de sub-
+escalas perdendo itens-chave. Para determinar se havia subescalas empiricamente e teoricamente válidas na WICS,
+uma análise fatorial exploratória foi necessária. Análise fatorial
+Para determinar se os itens foram agrupados dentro das subescalas pretendidas, uma análise fatorial comum, utilizando o eixo principal fac-
+foi realizada torção com rotação promax oblíqua. Na análise fatorial inicial, fatores com autovalores maiores
+foram retidos mais de 1,0, resultando em cinco fatores.
+
+Análises fatoriais alternativas foram realizadas para dois, três e
+soluções de quatro fatores, mas dentro de cada uma dessas análises, os fatores explicaram menos da metade da variância comum.
+INTERGERACIONAL DE TRABALHO CLIMATE 129
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+Na solução de cinco fatores, os fatores foram inicialmente responsáveis por 63,6% da variância comum e 50,3% após extrac-
+ções e rotação. O exame teórico das variáveis medidas também apoiou a retenção de cinco fatores, como
+explicado abaixo. A matriz de padrão rotacionada (ver Tabela 1) mostrou cinco fatores relativamente claros. Um mini-carregamento de fatores tradicional
+para que um item fosse considerado parte de um fator, utilizou-se mai de .30 (Hair, Anderson, Tatham, & Black, 1998). A maioria dos itens apresentou carga fatorial dominante única na solução rotacionada, tornando a inclusão fatorial relativamente reta-
+Em frente. Os únicos itens que necessitaram de mais análise foram o WGI2 (“Trabalhadores de todas as idades são respeitados no meu trabalho
+local), e IC4 (“Quantas vezes você interage com seus colegas de trabalho fora de sua geração no patrocinado pela empresa
+eventos?").
+
+WGI2 carregado no Fator 4 em .39, mas teve uma segunda carga mais alta de .34 no Fator 5. Porque fator 4
+contendo outros itens semelhantes da subescala teorizada do IGP, o IGP2 foi mantido nesse fator e não no fator
+5, que continha os itens da subescala LGS teorizados. IC4 carregado .38 no fator 1 e .32 no fator 5. A redacção
+o IC4 e seus itens acompanhantes para a subescala teorizada do CI nos levaram a remover esse item, pois ele potencialmente se refere
+às ocorrências que ocorrem fora do ambiente de trabalho, e os demais itens do CI referem-se a dias de trabalho mais imediatos
+encontros. Em sua maioria, os novos fatores foram semelhantes às subescalas teorizadas, com duas notáveis exceções. Os pontos
+WGI6, WGI7, e WGI8, todos os quais dizem respeito a deixar sua posição por causa da idade, carregados fortemente (.79, .95,
+Tabela 1. Estudo 1: Matriz de padrão rotacionada de 18 itens WICS.
+
+Factor Item 1 Factor 2 Factor 3 Factor 4 Factor 5
+LGS1: Colaboradores fora da minha geração não estão interessados em fazer
+amigos fora da sua geração.
+.174 .017 .143 .046 .357
+LGS3: Colaboradores fora da minha geração reclamam mais do que...
+trabalhadores da minha idade. .082 .177 /C0.033 /C0.098 .476
+PIA1: Eu me sinto confortável quando colegas de trabalho fora da minha geração tentam
+para fazer conversa comigo. .090 .090 .526 /C0.006 /C0.085
+PIA2: Gosto de interagir com colegas de diferentes gerações. /C0.150 .011 .856 .092 / C0.034
+PIA3: Meus colegas de trabalho fora da minha geração são interessantes e
+indivíduos únicos. .102 / C0.071 .703 / C0.061 .113
+IC1: Com que frequência você conversa com colegas de trabalho lá fora
+sua geração? .729 .068 .045 .136 /C0.107
+IC2: ... ter conversas com colegas de trabalho fora da sua geração
+relativa a outras coisas que não o trabalho?
+
+.751 .045 .051 / C0.002 / C0.062
+IC3: ... fale com seus colegas de trabalho fora de sua geração sobre seu
+Vidas pessoais?
+.887 .022 / C0.011 / C0.163 .061
+IC4: ... interaja com seus colegas de trabalho fora de sua geração em
+Eventos patrocinados pela empresa? .383 / C0.139 .080 .031 .322
+IC5: ... comer refeições com colegas de trabalho fora da sua geração durante a
+.549 / C0.080 / C0.163 .122 .163
+WGI1: Eu acredito que meu ambiente de trabalho é saudável para as pessoas
+/C0.076 .011 /C0.017 .558 .046
+WGI2: Trabalhadores de todas as idades são respeitados no meu local de trabalho. /C0.117 .133 /C0.074 .385 .338
+WGI4: Eu sou capaz de comunicar eficazmente com trabalhadores de diferentes
+gerações. .112 .046 /C0.005 .675 /C0.131
+WGI5: Trabalhar com colegas de diferentes idades aumenta o
+qualidade da minha vida profissional. .079 /C0.095 .097 .591 .005
+WGI6: Meus colegas de trabalho fazem trabalhadores mais velhos sentirem que devem se aposentar.
+
+.023 .790 / C0.074 / C0.034 .162
+WGI7: Eu sinto pressão dos trabalhadores mais jovens para desistir. /C0.033 .952 .054 /C0.051 /C0.010
+WGI8: Eu sinto pressão dos trabalhadores mais velhos para descer. .021 .738 .049 .116 .016
+GARF1: As pessoas trabalham melhor quando trabalham com outras pessoas da mesma idade./C0.063 .015 .400 /C0.033 .306
+Nota: As cargas fatoriais para os itens retidos em cada fator estão em negrito. 130 S. P. REI E F. B. B. BRYANT
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+e .74, respectivamente) por seu próprio fator, separado dos outros itens WGI. Este novo factor foi transformado em seu próprio
+subescala chamada “Retenção Intergeracional Local de Trabalho” (WIR). Separar estes itens da inclusão
+os itens são especialmente úteis do ponto de vista organizacional, uma vez que tratam especificamente das tensões
+sucessão, algo potencialmente comum em locais de trabalho com mão-de-obra multigeracional (North & Fiske, 2013). Além disso, o item GAF restante solitário, “As pessoas trabalham melhor quando trabalham com outros a sua mesma idade” carregado em .40 sobre
+Fator 3, que continha todos os três itens da subescala PIA. Porque o desacordo com a GAF1 indica que...
+a mentalidade de trabalhar com pares de diferentes idades tornou-se parte da subescala PIA.
+
+Para determinar se um escore global para o WICS foi apropriado, uma análise fatorial de segunda ordem da subescala cinco
+foram realizados escores. Os escores de subescala foram padronizados via transformações do escore Z. Para facilitar a interpretação, cinco
+os pontos foram então adicionados a cada subescala, resultando em médias de 5 e desvios padrão de 1 para cada subescala. Para cada participante, foram criados escores padronizados da subescala, tomando-se a média dos escores padronizados dos itens
+nessa subescala. Em seguida, foi realizada uma análise fatorial exploratória, via rotação do eixo principal com rotação promax. Uma solução unifatorial responsável por 52% da variância comum resultou, confirmando
+estrutura de segunda ordem sional das cinco subescalas de primeira ordem. Todas as cinco subescalas WICS carregadas altamente neste segundo
+Fator global da ordem: IC (.62), WIR (.60), PIA (.68), WGI (.61) e LGS (.65).
+
+Portanto, além de cinco subescalas
+escores, um escore total de WICS foi calculado para cada participante, somando seus escores de subescala padronizados.
+Estudo 1 Discussão
+Enquanto os achados do Estudo 1 fornecem suporte inicial para a confiabilidade e validade dos escores da WICS, houve sev-
+Limitações erais. Uma área que poderia ser melhorada é o conteúdo das subescalas WICS. A subescala LGS suf-
+na medida em que consistia apenas em dois elementos na sua forma final, que violavam a afirmação da Comrey (1988) de que pelo menos
+três variáveis são necessárias para identificar um fator comum. Podem ser levantadas questões sobre o conteúdo do
+escala também. Especificamente, os entrevistados responderam em uma escala de cinco pontos avaliando a frequência de comportamentos, enquanto
+as demais subescalas foram respondidas em escalas de quatro pontos de concordância.
+
+Portanto, o estudo 2 utilizou uniforme
+escolhas de resposta para todas as subescalas WICS.
+Apesar de suas limitações, o Estudo 1 forneceu suporte inicial para a confiabilidade e validade estrutural da WICS, mas
+apontou-se para a necessidade de maior refinamento tanto da escala em si como dos métodos estatísticos utilizados para estabelecer sua
+validade da medida. Estudo 2
+Na conclusão do Estudo 1, duas das subescalas WICS (IC e LGS) apresentaram propriedades insatisfatórias. Para fazer
+os escores nos itens WICS uniformemente comparáveis, a escala de resposta CI no Estudo 2 foi modificada para incluir quatro
+respostas-opções: “Nunca”, “Às vezes”, “Muitas vezes” e “Muitas vezes”. Esta escala de quatro pontos mede frequência
+de contato é semelhante ao do College Student Experience Questionnaire (CSEQ; Pace & Kuh, 1998), um amplamente
+utilizou-se escala com a qual os graduandos avaliam a frequência em que se envolvem em uma variedade de comportamentos.
+
+Para ampliar o número de indicadores para a subescala LGS de dois itens, a equipe de especialistas criou dois novos itens
+concebido para se correlacionar suficientemente e ser estruturalmente válido quando expresso como um factor comum com o outro
+Itens LGS: “Co-trabalhadores fora da minha geração geralmente falam sobre coisas que não me interessam” (LGS3), e
+“Co-trabalhadores fora da minha geração tendem a trabalhar de forma diferente do que os colegas da minha idade fazem” (LGS4). O conteúdo de
+estes itens adicionais de LGS foram derivados de queixas comumente ouvidas relativas a diferenças geracionais em
+o local de trabalho como discutido na mídia popular (por exemplo, DiRomualdo, 2006; Larson, 2008). INTERGERACIONAL DE TRABALHO CLIMÁTICO 131
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize.
+
+Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+Com os dois itens acima adicionados à subescala LGS, essa subescala, juntamente com as subescalas CI, PIA e WGI
+cada um continha quatro itens, restando apenas a subescala WIR com três itens. Para a uniformidade, a equipa de peritos
+um item adicional para a subescala WIR. A subescala WIR continha um item sobre o envelhecimento dos colegas de trabalho
+Os trabalhadores sentem que devem retirar-se. A equipe de especialistas criou um item (WIR4) pensado ter um significado semelhante como aquele
+artigo, mas que se aplicava aos trabalhadores mais jovens: “No meu local de trabalho, os trabalhadores mais jovens qualificados tendem a ser ignorados
+para promoções. “
+Esta versão revista do WICS (ver apêndice), com quatro itens em cada uma das cinco subescalas, seria submetida em
+Estudo 2 com testes similares de validade estrutural como o WICS original foi no Estudo 1, bem como fator confirmatório
+procedimentos analíticos para apoiar suas validades convergentes e discriminantes.
+
+Para medidas com as quais apresentar validade convergente, a equipe de especialistas criou dois novos instrumentos: Estereótipos
+sobre os trabalhadores mais velhos (St-Y) e os estereótipos sobre os trabalhadores mais jovens (St-O). Estas medidas foram consideradas
+ser mais adequado do que anteriormente discutido medidas existentes de ageismo que tendem a medir apenas atitudes para
+Ala de idosos. Este ageismo unidirecional não se mistura totalmente com a definição moderna de idade de Palmore como
+preconceito em relação aos membros de qualquer faixa etária. Cada A escala de estereótipos consistiu em quatro afirmações negativas sobre o grupo-alvo em comparação com o seu oposto (ei-
+Os trabalhadores mais jovens ou mais velhos).
+
+A equipe de especialistas gerou itens baseados em estereótipos negativos comuns sobre
+(por exemplo, “Os jovens trabalhadores não trabalham tão arduamente como os trabalhadores mais velhos”) ou os trabalhadores mais velhos (por exemplo, “Os trabalhadores mais velhos são
+dificuldade de formação em comparação com os trabalhadores mais jovens), frequentemente expressa na literatura popular em gestão ou
+recursos (por exemplo, Cassie, 2006). Esses estereótipos incluíam crenças sobre facilidade de formação, ética de trabalho, adaptação a novos
+tecnologia e lealdade à organização. Todos os itens foram projetados com uma escala de resposta de quatro pontos (“Strongly Dis-
+Concordo”, “Discordo”, “Acordo”, “Concordo plenamente”). Os itens da escala St-Y foram semelhantes no conteúdo aos itens St-O,
+mas fraseado de tal forma que os trabalhadores mais jovens eram o alvo do estereótipo.
+
+Acordo com os artigos no
+Escalas de O e St-Y indicaram endosso de estereótipos negativos baseados na idade sobre trabalhadores em idade mais avançada e mais jovem
+grupos, respectivamente, e foram utilizados para testar hipóteses sobre validade convergente.
+Para demonstrar que o WICS mede o clima intergeracional, e não apenas a satisfação global de um trabalho-
+lugar, sua validade discriminante seria avaliada utilizando uma versão modificada do Job Satisfaction Survey (JSS);
+Bellingham, 2004). Estudo 2 Visão geral e hipóteses
+Assim, o estudo 2 elaborou sobre o estudo 1 estabelecendo a validade de medida da WICS, mas com maior uniformidade
+escolhas de resposta e itens e medidas adicionais (St-Y, St-O e JSS) adicionados ao teste convergente e discriminante
+Validade. Além disso, a validade da medida foi testada por meio de procedimentos analíticos de fator confirmatório (CFA), em vez
+do que meios exploratórios.
+
+As hipóteses do estudo 2 foram semelhantes às do estudo 1 e focadas nas propriedades psicométricas do WICS,
+validade de conteúdo/estrutura e validade de construto (ou seja, validades convergentes e discriminantes):
+Hipótese 1: O WICS mostraria confiabilidade interitem suficiente (alfa de Cronbach>.80).
+Hipótese 2a: Modelo de cinco fatores proposto (com cinco subescalas teorizadas como variáveis latentes oblíquas de primeira ordem,
+ver Figura 1) melhor do que qualquer um dos três modelos alternativos, com base no nedχ
+2 testes de diferença
+Realizado através de procedimentos CFA. Hipótese 2b: O modelo de cinco fatores proposto alcançaria coeficientes relativos de adequação suficientes (GFI,
+AGFI, NFI, NNFI, IFI, CFI>.90; RMSR, RMSEA<.05). 132 S. P. REI E F. B. B. BRYANT
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize.
+
+Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+Hipótese 3a: Um modelo fatorial com variáveis latentes distintas WICS, St-Y e St-O não se adequaria melhor aos dados
+do que um modelo com uma variável latente global, demonstrando assim convergência entre o WICS e os estereótipos
+medidas. Hipótese 3b: Um modelo fatorial com variáveis latentes distintas da WICS e da JSS seria melhor para os dados
+do que um modelo com uma variável latente global, demonstrando assim a validade discriminante da WICS em relação
+medidas de satisfação do trabalho. Estudo 2 Método
+Participantes
+Foram fornecidos dados de 573 funcionários de três organizações de idosos sem fins lucrativos. Organizar...
+A liderança nacional concedeu permissão para solicitar dados aos funcionários participantes. A amostra foi em grande parte (88%)
+Figura 1. Modelo oblíquo alvo de cinco fatores com coeficientes padronizados de trajetória
+INTERGERACIONAL DE TRABALHO CLIMÁTICO 133
+Copyright © 2016 John Wiley & Sons, Ltd. J.
+
+Organizar. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+fêmea. A idade mediana era de 43 anos. Os participantes foram divididos relativamente uniformemente entre as faixas etárias: quase um quarto (24%)
+<br clear=left>== Ligações externas == Três quartos (75%) dos participantes
+As calças eram brancas; 16% eram afro-americanas; 3% eram asiáticas ou ilhas do Pacífico; e 3% eram hispânicas. Quarenta e um por cento dos participantes tinham trabalhado para seu empregador atual mais de três anos; 30% entre 1
+e 3 anos; e 29% tinham sido empregados < 1 ano. Cerca de metade (49%) da amostra trabalhou em saúde ou enfermagem;
+12% em serviços domésticos ou de manutenção; 12% em serviços de refeições; 10% em serviços de residência; e 10% em serviços administrativos
+Serviços, recursos humanos, contabilidade ou vendas. Procedimento e medidas
+Assistentes de pesquisa treinados participaram de reuniões trimestrais e explicaram aos funcionários o objetivo do estudo.
+
+A
+a primeira página da pesquisa incluiu uma carta de consentimento implícito reforçando o caráter voluntário da pesquisa, bem como
+como garantia do anonimato. Os funcionários da reunião que completaram a pesquisa foram convidados a selá-la em um envelope
+e depois deixá-lo em uma caixa fechada, que os assistentes de pesquisa coletaram. Os participantes não receberam qualquer compensação directa.
+Para completar a pesquisa, foi dada a opção de completá-la durante o dia de trabalho sem perder o salário. A maior parte das medidas utilizadas no Estudo 2 foi idêntica às utilizadas no Estudo 1, com excepção dos
+itens adicionados ao WICS e o uso das escalas St-O e St-Y. Itens do WICS pedindo aos respondentes que indiquem
+Acordo sobre uma “discordância forte”–“ A escala LGS, WIR, WGI e PIA foi fortemente concordada.
+apresentado por ordem aleatória.
+
+JSS
+A versão do JSS utilizada neste estudo continha 10 itens que medem a satisfação no trabalho (por exemplo, “O trabalho que eu faço está em
+linha com os meus valores pessoais), com os entrevistados pediu para indicar o seu acordo sobre um 4-ponto (“Discordo fortemente”
+a escala “Concordo forte”). Uma pontuação total maior em todos os 10 itens refletiu maior satisfação no trabalho. Estudo 2 Resultados
+Avaliação psicométrica
+A análise de confiabilidade da escala total mostrou coeficiente alfa de .854, suportando hipótese 1. Nenhuma resposta do item
+as distribuições foram altamente distorcidas ou desequilibradas, com base nos critérios de Clark e Watson (1995). Validade do conteúdo
+Tendo utilizado análise fatorial exploratória (AEF) no Estudo 1 para construir um modelo, testou-se a validade estrutural desse modelo.
+no Estudo 2 utilizando a AFC, hipotetizando o modeloa priorizar, em seguida, avaliando seu ajuste aos dados.
+
+Por causa do ordinal
+natureza da escala de resposta tipo Likert de quatro pontos (Bollen, 1989), métodos robustos de estimativa do WLS em
+agonal Os mínimos quadrados ponderados; Jöreskog, 1990) foram empregados para lidar com dados categóricos, com Satorra–Bentler
+(S–B) valores χ2 (Bryant & Satorra, 2012; Satorra & Bentler, 2001) a serem comparados, com base em Finney e
+Recomendações de DiStefano (2006). O uso da correção S–B com dados categóricos mostrou produzir
+χ2 mais precisos e erros padrão do que ML por si só (Green et al., 1997). A Figura 1 apresenta o modelo de medida pretendido para o WICS, composto por cinco subescalas de quatro itens cada. Cada subescala hipotetizada deveria ser uma variável latente subjacente a quatro variáveis indicadoras medidas (o
+itens nessa subescala). Assumiu-se que cada variável indicada apresentasse variação com base em sua variável latente e
+134 S. P. KING E F. B.
+
+BRYANT
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+Erro único inexplicável. As cinco variáveis latentes foram autorizadas a intercorrer, com base na ideia de que cada mea-
+certeza de um conceito distinto, mas relacionado. O ajuste do modelo oblíquo de cinco fatores proposto foi testado de forma incremental e por meio de ajuste relativo
+índices (GFI).
+
+Para testar o ajuste incremental, o valor de S–B χ2 do modelo oblíquo de cinco fatores foi comparado através do S–B
+Δχ2 a três modelos alternativos (AM), cada um dos quais foi aninhado dentro do modelo proposto: (i) um único fator
+modelo (AM1) onde uma variável latente explica variância em cada uma das 20 variáveis medidas; (ii) um fator de dois fatores
+modelo (AM3) em que uma variável latente está subjacente aos quatro indicadores de CI, e uma segunda variável latente está subjacente
+os restantes 16 indicadores (a razão para esta divisão ser que os itens de CI são respondidos numa escala de frequência,
+e os demais itens em escala de concordância tipo Likert; e (iii) um modelo ortogonal de cinco fatores (AM3) com o mesmo
+variáveis latentes como no modelo proposto, mas com variáveis latentes não correlacionadas.
+
+
+A adequação de cada modelo também foi avaliada através de índices de ajuste relativo, incluindo Jöreskog (1990) GFI e
+índice de ajustamento ajustado-GFI (AGFI); Bentler e Bonett (1980) normed (NFI) e não-NFI (NNFI); e Bentler’s
+(1990) índice comparativo de ajustamento (CFI). Para ser considerado adequado, o modelo proposto deve ter um valor mínimo de
+.90 sobre a maioria destes índices (Bentler & Bonett, 1980). Resíduo quadrado médio-raiz padronizado (SRMR) e raiz-
+erro quadrado médio de aproximação (RMSEA) também foram examinados, com RMR<,08 e RMSEA<,05 significando
+ajuste aceitável do modelo. Modelo alternativo 1 (AM1). Como esperado, o modelo de um fator produziu um ajuste maioritariamente inaceitável aos dados
+(ver quadro 2). Assim, um modelo que assume o WICS é unidimensional parece
+ser insustentável. Modelo alternativo 2 (AM2).
+
+Um modelo oblíquo de dois fatores produziu melhor qualidade de ajuste, mas ainda deixou espaço para
+melhoria (ver Quadro 2). As duas variáveis latentes correlacionaram-se significativamente (r =. 5 4 ) ,
+e todas as cargas fatoriais foram significativamente diferentes de zero. Modelo alternativo 3 (AM3). O terceiro modelo alternativo foi uma versão ortogonal do fator a priori.
+Modelo. O ajustamento deste modelo foi largamente insatisfatório (ver quadro 2). Modelo de Cinco Fatores. O modelo hipotetizado foi semelhante ao AM3, com exceção dos cinco latentes
+as variáveis foram autorizadas a se intercorrer, refletindo o pressuposto de que as cinco
+As subescalas foram relacionadas entre si. Este modelo oblíquo de cinco factores (ver figura 1)
+resultou em um ajuste superior aos dados em comparação com qualquer um dos modelos alternativos. A
+modelo-alvoS –B Δχ
+2(9) de 668,34 mostrou ser uma melhoria significativa
+Tabela 2.
+
+Estudo 2: Ajustar estatísticas de modelos de equações estruturais.
+
+
+Modelo df S –B χ2 NTWLS χ2* GFI AGFI NFI CFI SRMR RMSEA
+Validade estrutural
+AM1 170 1077.51 3025.34 .932 .916 .933 .939 .946 .109 .097
+AM2 169 757.10 2220.73 .960 .950 .961 .971 .974 .090 .078
+AM3 170 849.09 2297.31 .671 .594 .675 .647 .685 .261 .084
+Objectivo 160 377.34 1134.58 .978 .971 .978 .989 .991 .068 .049
+Validade convergente (pontos mais antigos)
+Alternativa 346 615.99 3134.40 .910 .894 .909 .944 .949 .120 .053
+Objectivo 343 572.98 1884.72 .927 .914 .927 .963 .966 .106 .049
+Validade convergente (formas mais jovens)
+Alternativa 346 560.77 2400.86 .930 .918 .931 .961 .964 .106 .047
+Objectivo 343 597.19 1699.12 .938 .927 .940 .969 .972 .100 .052
+Validade discriminatória
+Alternativa 401 1289.38 5498.65 .947 .938 .952 .962 .965 .101 .062
+Objectivo 402 1282.53 8096.55 .939 .929 .944 .954 .957 .107 .062
+*Teoria normal ponderada Quadrados mínimos χ2 para uso em Satorra–Bentler Escalado χ2 Diferença (S–B Δχ2) equação (Sato
+
+ra & Bentler, 2001).
+
+
+INTERGERACIONAL DE TRABALHO CLIMATE 135
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+em comparação com o AM2, p <.000001, e seus índices de ajuste foram superiores aos
+dos três modelos anteriores (ver quadro 2). As cinco variáveis latentes deste modelo foram:
+todos se correlacionaram significativamente entre si, variando de .32 (entre o CI e
+subescalas WIR) a .81 (entre as subescalas WGI e PIA). Todas as cargas fatoriais
+foram significativamente diferentes de zero. Confirmando a validade de conteúdo do WICS e sua conceituação multidimensional como cinco subescalas relacionadas,
+as estatísticas relativas e absolutas de adequação para o modelo pretendido, a priori (alvo), em comparação com o modelo alternativo
+modelos, apoiados Hipóteses 2a e 2b.
+
+Validade de construção: Validade convergente
+O estudo 2 buscou melhorar os testes de validade convergente utilizados no estudo 1 utilizando medidas de base etária.
+percepções (as escalas St-Y e St-O), e fazendo uso da modelagem de equações estruturais em modelos de teste que caracterizam
+combinados versus constructos focais e de critério separados. Este método estatístico ajusta os resultados para a fiabilidade das
+as medidas envolvidas, desatenuando assim as correlações observadas (Bollen, 1989; Bryant, King, & Smart, 2007). Uma pontuação alta em qualquer escala de estereótipos indicou endosso de estereótipos negativos sobre esse grupo-alvo. As escalas St-Y e St-O obtiveram confiabilidade suficiente, com alfas de Cronbach de .82 e .75, respectivamente.
+
+Seja...
+causa alguém que tende a concordar com a generalização baseada na idade negativa sobre ambos os grupos é provável que
+na WICS do que alguém que não endossa generalizações baseadas na idade negativa, uma forte relação inversa
+era esperado entre as pontuações nas escalas de St-O e St-Y e na WICS. Esta relação negativa esperada será
+entre o clima intergeracional do local de trabalho e o endosso estereotipado negativo baseado na idade representariam conver-
+validade do Gent. Para avaliar a validade convergente entre as escalas WICS e Stereotype, foi utilizado CFA para testar combinado
+versus modelos separados (Bryant et al., 2007).
+
+Neste caso, um modelo (Convergente Validade Alternativa Modelo) envolveu três variáveis latentes de segunda ordem (a
+WICS de segunda ordem, St-Y e St-O), e o modelo concorrente (Convergent Vality Target Model) fundiram WICS
+itens com St-Y e St-O, resultando em um fator global (ver Figuras 2 e 3). Devido às restrições internas
+as variáveis latentes de primeira ordem do software de modelagem LISREL, St-Y e St-O
+Y e St-O para se correlacionarem. Tal como com o CFA, foram utilizados métodos robustos de estimativa do WLS para
+dados categóricos. S–B χ
+Em seguida, foram comparados 2 valores de cada conjunto de dois modelos através do procedimento S–B Δχ2. Para essa etapa, ao invés de testar a amostra como um todo, foi realizada uma comparação para os funcionários mais jovens, e
+Uma para os empregados mais velhos.
+
+A amostra foi dividida por idade, pois em uma amostra contendo uma ampla gama de idades participantes,
+dentro de toda a amostra, o nível de endosso estereotipado negativo de cada grupo etário pode ser atenuado
+o nível de endosso estereotipado do outgroup sobre si mesmo. Ou seja, o nível de estereótipo dos trabalhadores mais jovens
+endosso sobre os trabalhadores mais velhos pode ser enfraquecido por incluir trabalhadores mais velhos nessa mesma amostra, e vice-versa. A amostra original incluiu 573 participantes de 18 a 75 anos, com mediana de 43 anos. Realizar uma mediana
+a divisão resultou em duas amostras de tamanho aproximadamente igual, a seguir denominadas grupo mais jovem (n = 279, idade
+18–42) e grupo mais velho (n = 282, idade 44–75).
+
+Competindo Alternativa e Alvo Os modelos foram então testados para
+cada faixa etária, com a expectativa de que, para cada faixa etária,
+medidas focais e de critério não mostrariam uma diferença considerável no ajuste em comparação com o modelo alvo com um
+fator global.
+Validade convergente do grupo anterior
+O Modelo Alternativo do Grupo Idoso forneceu um ajuste adequado aos dados (ver Quadro 2). As correlações entre
+as variáveis latentes de segunda ordem WICS e St-O e St-Y estavam em consonância com as expectativas, como as correlações do WICS
+136 S. P. REI E F. B. B. BRYANT
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025].
+
+Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+com St-Y e St-O foram/C0,45 e/C0,21, respectivamente. Estas correlações sugerem que os trabalhadores mais idosos
+e receberam um clima intergeracional positivo, quanto menos provável fossem de endossar estereótipos negativos sobre jovens
+trabalhadores, mas a relação não foi tão forte quando endossaram estereótipos negativos sobre trabalhadores mais velhos. Suportando a Hipótese 3a e confirmando a validade convergente da WICS dentro da amostra dos participantes
+Idade igual ou superior a 44 anos, o Modelo Alvo do Grupo Idoso (ver Figura 2 e Tabela 2) ajusta-se aos dados tão bem como o
+Modelo alternativo, S–B Δχ
+2(3) = 5,93,p= .11.
+O Modelo Alternativo do Grupo Younger também forneceu um ajuste aceitável aos dados.
+
+As correlações entre
+as variáveis latentes da ordem WICS e St-O e St-Y foram consistentes com as expectativas, como as correlações da WICS com St-Y
+e St-O foram/C0,20 e/C0,46, respectivamente. Da mesma forma que as correlações do grupo mais idoso, essas correlações sugerem
+que quanto mais jovens os trabalhadores percebiam um clima intergeracional positivo, menos
+estereótipos negativos sobre trabalhadores mais velhos, mas a relação não foi tão forte quando endossa estereótipos negativos
+sobre o seu próprio grupo. Suportando a Hipótese 3a e confirmando ainda mais a validade convergente da WICS dentro
+Figura 2. Modelo-alvo de validade convergente do grupo mais velho com coeficientes de trajetória padronizados
+INTERGERACIONAL DE TRABALHO CLIMATE 137
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize.
+
+Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+a amostra dos participantes com idade igual ou superior a 42 anos, o Modelo Alvo do Grupo Jovem (ver Figura 3 e Tabela 2),
+dados tão bem quanto o Modelo Alternativo, S–B Δχ2(3) = 4,17, p= .24. Validade de constructo: validade discriminante
+Para testar a validade discriminante da WICS, a relação entre os escores da WICS e a satisfação no trabalho foi exame-
+ined. Embora os dois conceitos possam estar relacionados, a ausência de uma forte relação
+o clima nacional e a satisfação geral no trabalho apoiariam a validade discriminante da WICS. Dois concorrentes
+modelos foram criados e testados: (i) um Modelo Discriminante de Validade
+WICS de segunda ordem e JSS; ver figura 4); e (ii) um modelo alternativo de validade discriminante concorrente que
+fundiu itens WICS com itens JSS, resultando em um único fator global.
+
+Nós hipotetizamos que o modelo differenti-
+o ating entre as medidas focais e discriminantes se adequaria aos dados significativamente melhor do que o modelo com um
+fator global, apoiando assim a validadediscriminante do WICS.
+Apoiando parcialmente a validade discriminante do WICS, o Modelo de Alvo de Validade Discriminante com
+mas variáveis latentes relacionadas forneceram um ajuste aceitável aos dados, mas o ajuste da Validade Discriminante
+Figura 3. Grupo mais jovem modelo de validade convergente alvo com coeficientes padronizados de trajetória
+138 S. P. REI E F. B. B. BRYANT
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025].
+
+Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+Modelo alternativo foi apenas marginalmente significativamente pior, S–B Δχ2(1) = 3,14, p= ,08 (ver Tabela 2). O pequeno
+efeito da separação da SIC e da satisfação no trabalho variáveis latentes, em comparação com a sua combinação como uma
+iable, combinado com a correlação relativamente alta (.58) entre as duas variáveis latentes separadas, mostra
+os constructos estão um pouco relacionados. Mas são os dois conceitos melhor concebidos como a mesma construção, ou como separados
+Mas construções relacionadas? A correlação de .58 equivale a
+2 valor de .34, indicando que a satisfação no trabalho e
+o clima intergeracional no trabalho compartilha 33,6% de sua variância, e que 66,4% de cada construto
+é independente do outro construto.
+
+Ou seja, os construtos são cerca de duas vezes (66,4/33,6 = 1,98) como indepen
+dent um do outro como eles estão correlacionados, fornecendo suporte limitado para a Hipótese 3b e o discriminante
+validade do WICS.
+Estudo 2 Discussão
+Os achados do estudo 2 apoiaram a substituição de itens subótimos da escala utilizada no estudo 1, resultando em cinco
+dimensões relacionadas, cada uma medida por quatro itens. Testes modelos concorrentes mostraram as relações previstas
+entre escores WICS, medidas de estereotipagem e satisfação no trabalho. Os resultados do estudo 2 confirmaram a conceituação do ageismo no trabalho como cinco dimensões relacionadas, ao invés de
+um construto global, através do melhor ajuste de um modelo oblíquo do que um modelo ortogonal. Ver atitudes baseadas na idade
+Figura 4.
+
+Modelo alvo de validade discriminante com coeficientes de trajetória padronizados
+INTERGERACIONAL DE TRABALHO CLIMATE 139
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+multidimensionalmente ajusta-se a trabalhos anteriores sugerindo que o e
+tence e calor (Cuddy & Fiske, 2002); competência, calor, comportamento, atratividade e estereótipos de idade (Kite,
+Stockdale, Whitley, & Johnson, 2005), ou tensão baseada em sucessão, identidade e consumo (North & Fiske, 2013). Uma limitação fundamental dos estudos 1 e 2 diz respeito à natureza dos participantes que concluíram o WICS e accom-
+Medidas de acompanhamento. As amostras foram constituídas por empregados de vários idosos sem fins lucrativos - Não.
+zações. Devido às orientações das organizações para o atendimento de idosos, é possível que seus funcionários
+o envelhecimento e a dinâmica intergeracional foram vistos de forma diferente da população em geral.
+
+É também provável que estes
+os trabalhadores teriam tido mais contacto com os idosos em geral do que o trabalhador típico, o que pode ter afectado
+suas percepções de colegas de trabalho de diferentes idades. Portanto, no Estudo 3, foi utilizada uma medida mais sensível de inter-
+o contato de grupo entre colegas de diferentes idades como variável de desfecho para examinar como os escores da WICS predizem a con-
+tacto. O contato intergeracional intergrupos é especialmente importante como variável de critério, pois como força de trabalho
+idades, mais oportunidades surgirão para reduzir o preconceito através do contacto cooperativo no local de trabalho (Norte &
+Fiske, 2012).
+
+Além disso, utilizou-se a análise de regressão múltipla para avaliar a validade de critério para que pudéssemos também avaliar
+utilizar a validade discriminante e incremental do WICS, testando a hipótese de que o WICS contribui para o
+variância única na previsão do contato intergrupo acima das medidas de satisfação no trabalho e atitudes baseadas na idade.
+As amostras participantes dos estudos 1 e 2 também limitam a generalização de nossos achados a uma maior variedade de estudos.
+Trabalhadores. Embora diversa na idade e cumprindo uma variedade de ocupações dentro de suas organizações, a maioria dos participantes em
+Os estudos 1 e 2 estiveram envolvidos com algum aspecto do cuidado em saúde. Essas amostras também foram homogêneas em termos de
+gênero— mulheres compuseram quase três quartos da amostra no Estudo 1 e quase 90% da amostra no Estudo 2.
+
+Portanto, no Estudo 3, amostramos uma maior variedade de indústrias e ocupações, com maior equilíbrio em termos de
+gênero, a fim de aumentar a validade externa do WICS.
+Estudo 3 Hipótese
+Com dados demográficos e medidas de satisfação no trabalho, estado de tutoria, tensão intergeracional e idade
+estereótipos de trabalho contabilizados, escores WICS preveriam significativamente o contato intergrupos acima e além de outros
+potenciais variáveis preditoras, fortalecendo assim sua validade de critério e fornecendo evidências que sustentem a discriminação
+e validade incremental. Método do Estudo 3
+Participantes
+Os participantes (N = 597; 60,8% homens; média de idade = 32,2 anos, faixa 18–67) foram recrutados por meio da Amazon Mechanical
+Turk (MTurk). Um pré-requisito para a qualificação para o estudo foi que os participantes trabalhavam pelo menos 20 horas por semana em um
+trabalho onde interagiam diariamente com vários colegas de trabalho.
+
+Eram principalmente brancos (78,7%); com 9,5%
+Asiático; 5,2% afro-americano, 3,9% hispânico, e 2,6% quer nativo americano, pacífico, ou
+“Outros”/misturados.
+As indústrias e as profissões variaram, sendo as três indústrias mais populares o comércio a retalho (11,9%), o ensino
+serviços (11,2%) e serviços profissionais, científicos ou técnicos (11,1%);
+vendas ou profissões relacionadas (11,6%), computador ou matemática (11,1%), e educação, formação ou biblioteca (7,5%). Os participantes trabalhavam, em média, 39,1 horas por semana, tendo sido empregados em média 6,8 anos nos seus
+contrato de arrendamento e 4,9 anos com o seu empregador actual. 140 S. P. KING E F. B. B. BRYANT
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize.
+
+Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+Procedimento e medidas
+Os participantes completaram o estudo através da plataforma de levantamento online Qualtrics, e receberam pagamento nominal
+através de MTurk. Além de um questionário demográfico e o mesmo instrumento WICS de 20 itens (alfa = 0,85)
+e Job Satisfaction Survey (JSS; alfa = 0,90) como no Estudo 2, foram solicitados a completar as seguintes medidas:
+Atitudes em relação à Escala de Trabalhadores Idosos (AOWS; Gringart et al., 2013). O AOWS contém 28 itens que pedem aos inquiridos que avaliem trabalhadores mais velhos (idade entre 55 e 70 anos) em comparação com trabalhadores mais jovens (idade entre 25 e 70 anos).
+40) trabalhadores que utilizam uma escala de 7 pontos (1 = muito menos, 7 = muito mais). Os escores totais são somados, com escores de 112 indicando
+nenhum viés em relação a ambos os grupos etários, escores acima de 112 indicando viés positivo para os trabalhadores mais velhos, e escores abaixo
+112 indicam viés positivo em relação aos trabalhadores mais jovens.
+
+Porque os escores brutos do AOWS mediram ambos os vieses em favor de e
+em relação aos trabalhadores mais velhos, os escores da escala foram ajustados para refletir mais viés em ambos os sentidos, o que foi necessário para
+calcular porque as pontuações WICS relacionam-se com vieses para qualquer geração diferente do seu próprio. Os escores ajustados foram:
+em seguida, log-transformado para reduzir a inclinação positiva. Esta escala (alfa = 0,89) foi incluída para fornecer uma medida de
+atitudes erais em relação aos trabalhadores mais velhos e mais jovens. Escala de Sucessão, Identidade e Consumo (SIC; North & Fiske, 2013).
+
+A medida SIC contém 20 itens solicitando aos participantes que completem uma escala Likert de 6 pontos em resposta às afirmações
+indicativos de atitudes negativas gerais em relação aos idosos baseadas em tensão intergeracional, como por exemplo:
+“Nós incluímos o SIC (alfa = 0,92) por causa do seu potencial rela-
+ções com o clima intergeracional do local de trabalho.
+Escala de Contato Intergrupos (CIS; Bousfield & Hutchinson, 2010). O ICS é uma medida de dois itens da quantidade e qualidade de contato com um determinado grupo. O primeiro item pede par-
+para avaliar a quantidade de contacto que têm com um grupo de pessoas numa escala de 1 (quase nunca) a 5 (cada
+dia), e o segundo pergunta sobre a qualidade do contato (1 = muito ruim, 5 = muito bom).
+
+As respostas aos dois itens são
+multiplicados para criar um escore de índice, com escores mais altos indicando contato mais positivo do grupo. Estudo 3
+os participantes foram solicitados a responder duas vezes às perguntas do ICS, referenciando primeiro os trabalhadores mais velhos (55-70), e depois os mais jovens (55-70).
+Trabalhadores (25–40). As faixas etárias para trabalhadores mais velhos e mais jovens foram criadas para serem consistentes com as fornecidas
+nos AOWS. O contacto com os trabalhadores mais jovens (ICS-YW) e mais velhos (ICS-OW) foi incluído para servir de
+vir variáveis ao testar o critério do WICS e validações incrementais. Estudo 3 Resultados
+As variáveis critério, ICS-YW e ICS-OW, mensuraram o contato positivo com dois grupos distintos de trabalhadores,
+mais jovem e mais velho. A fim de verificar se o contato dos participantes com trabalhadores com idades diferentes estava sendo avaliado,
+os participantes foram divididos em dois grupos, 40 e mais jovens (n = 485), e acima de 40 (n = 86).
+
+Foram utilizados 40 anos de idade como
+o ponto de corte porque era a fronteira superior do grupo de trabalhadores mais jovens (25-40 anos) no AOWS e ICS. Para
+trabalhadores do grupo 40-e-mais jovens (a seguir denominado “grupo mais jovem”),
+(ICS-OW) como variável de critério. Para os trabalhadores do grupo acima de 40 (a seguir “grupo mais velho”), utilizamos
+o contacto com os trabalhadores mais jovens (ICS-YW) como variável de critério. Foram realizados dois conjuntos de análises de regressão múltipla hierárquica, um para os grupos mais jovens e mais velhos. Cada modelo de regressão começou com um conjunto de variáveis demográficas incluindo idade, horas trabalhadas por semana e anos.
+com o actual empregador. O próximo passo incluiu escores de AOWS transformados, escores de JSS e escores de SIC. A terceira etapa
+adicionado escores WICS ao modelo.
+
+Entrar preditores de forma hierárquica nos permitiu testar a validade incremental
+através da avaliação da variação explicada (R
+2) como resultado de cada etapa da análise de regressão.
+INTERGERACIONAL DE TRABALHO CLIMÁTICO 141
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+Regressão dos grupos mais jovens (ver Quadro 3)
+No Passo 1, com preditores de idade, horas trabalhadas por semana e anos com empregador atual, regressão significativa
+equação foi encontrada,F(3, 442) = 5,20,p = .002,R2 = .03. Idade foi o único preditor significativo
+do grau de contacto positivo com os trabalhadores mais velhos para o grupo mais jovem (β = .16,p <.01). O passo 2 adicionou os escores de AOWS, JSS e SIC ao modelo, produzindo uma equação de regressão significativa, F(6, 439).
+= 9,10,p <,001,R2 = .11. Idade, escores JSS e SIC foram todos preditores significativos neste modelo, indicando
+que ser mais velho, relatar mais satisfação no trabalho e perceber menos tensão intergeracional previram uma maior
+groe de contato positivo com trabalhadores mais velhos para a faixa etária de 40 anos e mais jovens.
+
+Como um conjunto, estes três preditores adicionaram
+8% variância única na predição do grau de contato positivo com trabalhadores mais velhos para o grupo mais jovem,F(3, 478)
+= 12,58,p <,001. Notavelmente, os escores da AOWS não foram significativamente relacionados ao contato positivo para trabalhadores mais jovens,
+sugerindo que, embora a escala mede atitudes em relação aos trabalhadores mais velhos, este constructo não está relacionado ao real
+contacto com trabalhadores mais velhos. Os escores da WICS foram adicionados no Passo 3, produzindo novamente uma equação de regressão significativa,F(7, 438) = 13,88,p <,001,
+R
+Neste modelo final, idade, escore SIC e escore WICS foram preditores significativos, demonstrando que
+o contato positivo com trabalhadores mais velhos aumentou à medida que os participantes mais jovens cresceram na idade, percebidos menos intergêneros
+A tensão nacional e a percepção de um clima intergeracional mais positivo no local de trabalho.
+
+Apoiar a discriminação
+a ligidade da WICS, os escores da JSS perderam sua força preditiva após os escores da WICS serem adicionados ao modelo, e
+Os escores da WICS foram quase três vezes mais fortes em relação ao contato positivo com idosos do que qualquer outro sig-
+preditor nificante.
+Regressão do Grupo Idoso (ver Quadro 4)
+Passo 1, com apenas variáveis demográficas como preditores, produziu uma equação de regressão não significativa, F(3, 77) = ,66,
+p = .58,R2 = .03. O passo 2 adicionou escores AOWS, JSS e SIC ao modelo e produziu uma equação de regressão significativa,F(6, 74)
+= 3,41,p = 0,005,R2 = 0,22. Os escores JSS e SIC foram preditores significativos, indicando que para os participantes idade 41 e
+mais velhos, relatando mais satisfação no trabalho e menos percepção de tensão intergeracional relacionada ao maior grau de posi
+Contacto com os trabalhadores mais jovens.
+
+Como conjunto, esses três preditores adicionaram 19% de variância única em relação ao grau
+de contato positivo com trabalhadores mais jovens para o grupo mais idoso,F(3, 79) = 6,02,p < 0,001.
+Os escores da WICS foram adicionados no Passo 3, produzindo novamente uma equação de regressão significativa, F(7, 73) = 4,01,p = 0,001. Apoiando a validade discriminante da WICS, os escores da WICS foram os únicos preditores significativos nesta final
+Quadro 3. Estudo 3: Resumo da análise de regressão hierárquica para variáveis que predizem o contato positivo do grupo mais jovem com
+Trabalhadores mais velhos. Modelo 1 Modelo 2 Modelo 3
+Variável BS E B β BS E B β BS E B
+Idade .17 .06 .16** .13 .06 .12* .14 .06 .13*
+Horas semanais .05 .03 .08 .04 .03 .06 .04 .03 .05
+Anos w.
+
+empregador /C0.04 .10 /C0.02 /C0.02 .10 /C0.01 /C0.03 .09 /C0.02
+JSS 1.52 .53 .13** .15 .56 .01
+AOWS .47 .63 .03 .93 .61 .07
+SIC / C01.64 .35 / C0.23*** / C0.89 .35 / C0.12*
+WICS 1.04 .17 .32***
+R
+2 .03 .11 .18
+F para ΔR2 5.20** 12.58*** 37,95***
+* p <. 05. ** p <. 01. *** p <. 001. 142 S. P. REI E F. B. B. BRYANT
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+modelo, demonstrando que percebe-se um clima intergeracional mais positivo no
+o contato com os trabalhadores mais jovens para os participantes mais velhos; assim, tanto os escores do JSS quanto os escores do SIC perderam o
+a força após os escores da WICS foi adicionada ao modelo. Apoiando a validade incremental do WICS, tanto para os trabalhadores mais jovens quanto para os mais velhos, acrescentando escores do WICS ao
+a equação de regressão que prevê contato positivo com colegas de trabalho de diferentes idades resultou em maior poder preditivo
+para o modelo.
+
+Após o controle das variáveis demográficas, atitudes em relação aos trabalhadores mais velhos, tensão intergeracional,
+e satisfação no trabalho, o WICS acrescentou 7% de variância única em relação ao grau de contato positivo dos trabalhadores mais jovens com
+trabalhadores mais velhos,F(1, 477) = 37,95,p < 0,001 e 6% de variância única em relação ao grau de con-
+tacto com trabalhadores mais jovens,F(1, 78) = 6,20,p < 0,015. Para as faixas etárias mais jovens e mais velhas, o WICS apresentou habilidade
+acima e além de medidas de satisfação no trabalho, vieses em relação aos trabalhadores mais velhos, e tensão intergeracional em relação
+contato cooperativo, confirmando sua validade de critério como medida de clima intergeracional no local de trabalho. Discussão
+Implicações
+Os achados desses três estudos corroboram a confiabilidade e a validade da WICS.
+
+O estudo 1 estabeleceu uma
+o arcabouço estrutural para a escala como incluindo cinco subescalas, e mostrou-se relacionado às atitudes sobre o
+trabalhadores, satisfação no trabalho e orientação. Os resultados do estudo 2 apoiaram a substituição de itens subótimos de
+a escala utilizada no Estudo 1 e em geral apoiou as valida
+da WICS revista. O estudo 3 apresentou evidências que sustentam a validade discriminante e a validade incremental de
+o WICS e confirmou sua validade de critério em uma amostra ocupacionalmente mais diversificada. A conceituação do WICS como cinco subescalas relacionadas, em vez de uma medida global, permite mais pré-
+Cise a utilização por organizações que procuram medir o clima intergeracional de um local de trabalho, tal como visto através dos olhos dos seus
+pessoal.
+
+Em particular, o WICS inclui cinco subescalas relacionadas, cada uma delas contendo quatro itens. Quatro dos sub...
+as escalas (WIR, PIA, LGS e WGI) contêm itens que solicitam aos participantes para avaliar o quanto concordam com vários estados-
+e a quinta subescala, CI, contém itens que solicitam aos participantes que avaliem com que frequência têm diferentes tipos de
+contacto com trabalhadores de diferentes idades. Considerando atitudes para com colegas de trabalho de diferentes idades como um composto de cinco
+subescalas relacionadas suportam a visão multidimensional do ageismo defendida por trabalhos anteriores (Cuddy & Fiske, 2002;
+Kite et al., 2005; North & Fiske, 2013), e permite uma exploração da dinâmica intergeracional— algo
+necessários, mas em grande parte ausentes da literatura de egeísmo (North & Fiske, 2012; Thomas et al., 2014). Tabela 4.
+
+Estudo 3: Resumo da análise de regressão hierárquica para variáveis que predizem o contato positivo do grupo mais velho com
+trabalhadores mais jovens.
+Modelo 1 Modelo 2 Modelo 3
+Variável BS E B β BS E B β BS E B
+Idade /C0.02 .09 /C0.03 /C0.01 .09 /C0.02 .00 .08 .00
+Horas semanais /C0.02 .07 /C0.03 /C0.03 .06 /C0.04 /C0.04 .06 /C0.07
+Anos por empregador 10 .07 .16 .09 .06 .15 .11 .06 .19
+JSS 3.01 1.01 .32** 1.50 1.15 .16
+AOWS .39 1.11 1.04 1.40 1.14 .14
+SIC /C01.46 .71 /C0.22* /C0.86 .73 /C0.13
+WICS .83 .33 .34
+R
+2 .03 .22 .28
+F para ΔR2 .66 6.02** 6.20*
+*p <.05. **p <.01. ***p <.001. CLIMÁTICA INTERGENERAL DE TRABALHO
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025].
+
+Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+Do ponto de vista organizacional, os resultados do WICS podem fornecer uma imagem global do intergen.
+clima eracional, bem como um exame mais matizado de onde essa organização se destaca e onde ela pode precisar
+melhoria. Por exemplo, se uma organização encontrar notas baixas para a Retenção Intergeracional no Local de Trabalho
+scale, a gestão pode dedicar recursos para enfatizar como as promoções são baseadas no mérito, em vez de se
+base, e como as contribuições de cada empregado são valorizadas, independentemente de quanto tempo eles trabalharam lá ou
+como estão perto da reforma. Além disso, insights de grande escala, multi-organizacional uso do WICS poderia adicionar a um corpo crescente de
+investigação sobre impactos conflitantes da diversidade etária na produtividade no local de trabalho (ver Boehm & Kunze, 2015).
+
+De
+Meulenaere, Boone e Buyl (2016) mostraram que o impacto positivo da variedade etária na produtividade foi reforçado
+em empresas de maior dimensão e com maior segurança no emprego, e apelou a uma maior investigação sobre moderadores da diversidade etária,
+incluindo as que poderiam ser afectadas pela política de recursos humanos. Kunze, Boehm e Bruch (2013) encontraram o topo
+a ausência de estereótipos de idade negativa e a presença de políticas de recursos humanos favoráveis à diversidade foram
+moderadores de nível organizacional do impacto do clima negativo idade-discriminação no desempenho organizacional. O WICS, através da avaliação do clima intergeracional de um local de trabalho, proporciona um meio para medir diversos aspectos da
+tais variáveis moderadoras.
+
+A variável critério utilizada no Estudo 3, em que medida os trabalhadores se engajam em cooperativas intergeracionais, intergeracionais,
+contato de grupo, é importante de um sentido organizacional também, apoiando Iweins, Desmette, Yzerbyt, e
+Stinglhamber's (2013) verificar que o contacto intergeracional no local de trabalho afecta positivamente as atitudes profissionais. Cooperativa
+o contato entre trabalhadores de diferentes gerações pode ocorrer sob a forma de tutoria. Mentoria no local de trabalho
+tem potencial para beneficiar o mentor, o mentoe, e a organização em geral (Ramaswami & Dreher, 2007). Resultados positivos da orientação incluem promoção e salário (Allen, Eby, Poteet, Lentz, & Lima, 2004),
+baixa intenção de rotatividade (Kraimer, Seibert, Wayne, Liden, & Bravo, 2011;
+mitment (Craig, Allen, Reid, Riemenschneider, & Armstrong, 2012).
+
+A relação entre o inter-
+o clima eracional e a tutoria é uma das que merecem ser exploradas, embora a operacionalização da tutoria seja
+importante. Assumindo que a relação mentora envolveria uma interação em que um trabalhador mais velho mentora
+um protegido mais jovem pode ser um passo demasiado longe, uma vez que a tutoria poderia ocorrer entre os trabalhadores
+ger worker como mentor e trabalhador mais velho como protegido (ou seja, “orientação inversa”, Murphy, 2012). No entanto, se a
+a relação mentora caracteriza as condições necessárias para o contato cooperativo para reduzir o preconceito,
+Espera-se que haja uma associação positiva entre o grau de tutoria num local de trabalho e o grau de participação no trabalho.
+o clima geracional, e o WICS poderia ser usado como uma medida da eficácia de um
+Programa de orientação.
+
+A relação entre os escores da WICS e os escores de satisfação no trabalho, ao mesmo tempo em que não fornece suporte ideal para o
+a validade criminante do WICS no Estudo 2, ressalta ainda a importância de manter um
+o ambiente de trabalho. Dado que a satisfação dos trabalhadores é um indicador fundamental da retenção dos trabalhadores,
+produtividade e satisfação do cliente (Reichheld, 1996), profissionais de recursos humanos e decisores
+seria sábio reconhecer que as opiniões de um empregado sobre o clima intergeracional de uma organização impactam
+ela ou sua satisfação geral no trabalho, ecoando o trabalho de Boehm, Kunze, e colegas (Boehm & Kunze, 2015;
+Boehm, Kunze, & Bruch, 2013; Boehm, Schröder & Kunze, 2013; Kunze et al., 2011) sobre os efeitos de uma
+clima positivo entre idade e diversidade.
+
+Em contraste com as medidas anteriormente mencionadas de idade geral para idosos, a WICS avalia os empregados ’
+atitudes em relação a colegas de trabalho de diferentes idades no local de trabalho, envolvendo assim todas as idades dos empregados como ambos
+respondentes e alvos. Ao não limitar o seu âmbito de aplicação aos trabalhadores mais velhos, o WICS é, na realidade, um
+medida de idade do que instrumentos que focam em idosos, com base na definição de
+tendência baseada na idade para qualquer faixa etária. A capacidade do WICS para medir construções relacionadas com a idade através de gerações
+pode explicar sua superior validade incremental, em comparação com o AOWS e SIC, em relação ao CI, como demonstrado em
+Estudo 3.
+
+Este estudo acrescenta ao grande conjunto de pesquisas realizadas sobre o envelhecimento e o local de trabalho, indo além de demo-
+gráficos e abordando percepções, atitudes e clima – algo necessário no campo (Boehm & Kunze,
+2015; Lyons & Kuron, 2014).
+144 S. P. KING E F. B. B. BRYANT
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+Limitações
+O estudo 3 procurou abordar uma limitação fundamental dos estudos 1 e 2, o fato de as amostras serem compostas por funcionários em
+organizações orientadas para o cuidado de longa duração das populações idosas. Utilizando MTurk como pool de participantes permitido
+amostramos um grupo ocupacionalmente diversificado de trabalhadores, melhorando assim a validade externa do WICS, mas também
+traz consigo um conjunto separado de questões. A idade da amostra de MTurk (média = 32,7) foi positivamente distorcida, com
+mais trabalhadores com idade igual ou superior a 40 anos.
+
+Embora a amostra on-line do Study 3 fosse certamente composta por um
+conjunto de participantes cupacionalmente diversificado do que aqueles das amostras de cuidados de longa duração nos Estudos 1 e 2, a integridade de
+Os dados MTurk, em geral, podem ser questionados, embora a sua fiabilidade tenha sido largamente apoiada em grandes
+análises métricas (Buhrmester, Kwang, & Gosling, 2011) e estudos de replicação (Crump, McDonnell, & Gureckis,
+2013). Como a pesquisa de ciências sociais com MTurk proliferou ao longo dos últimos dez anos, um corpo considerável de
+Ature (por exemplo, Berinsky, Huber, & Lenz, 2010), blogs (por exemplo,“Experimental Turk,”https://experimentalturk.wordpress. com) e literatura revisada por pares (por exemplo, Chandler, Mueller, & Paolacci, 2014) surgiram sobre as melhores práticas
+garantir a qualidade dos dados.
+
+Seguimos o maior número possível de boas práticas, incluindo partici pré-screening - Não.
+calças, utilizando qualificações, postando em fóruns MTurk, e incluindo verificações de atenção em pesquisas.
+A validade de construto da WICS pode ser reforçada. Enquanto os escores de WICS foram negativamente correlacionados com
+medidas de estereotipagem, essa relação não foi tão forte quanto a encontrada entre os escores da WICS e a satisfação no trabalho. No entanto, no Estudo 3, os escores da WICS ainda foram capazes de se relacionar com o contato positivo acima dos efeitos do s
+isfaction e múltiplas outras medidas do ageismo, mostrando que o clima intergeracional de um local de trabalho é realmente
+mais do que mera satisfação dos empregados. Ressalta-se, ainda, que a variável critério no Estudo 3, contato, foi um índice de dois itens mensurando quan-
+qualidade e qualidade do contacto com colegas de trabalho de diferentes idades, respectivamente.
+
+Porque apenas dois itens criaram este índice,
+questões sobre suas propriedades psicométricas poderiam ser levantadas. Embora a construção do contato tenha sido amplamente
+pesquisado, não foi possível localizar uma medida validada da mesma adequada para a medição do contato de co-trabalhador em uma amostra
+tão ocupacionalmente diversa quanto o que recrutamos de MTurk. Assim, adaptou-se a medida de contato de dois itens utilizada
+de Bousfield e Hutchinson (2010) em seu estudo do contato intergeracional e do e
+num contexto semelhante. A variedade de ocupações que esperávamos encontrar na amostra MTurk também exigiu fraseamento
+as questões tão amplas quanto possível e não diferenciando entre o
+tated por tarefas de trabalho, porque os trabalhadores em diferentes ocupações podem não compartilhar as mesmas definições desses termos.
+
+Sugerimos que pesquisas futuras sejam feitas dentro de organizações ou ocupações individuais, onde seja mais viável
+fornecer múltiplos exemplos de tipos de contacto voluntários e obrigatórios. Variáveis de critério como o empregado
+o volume de negócios ou a produtividade poderiam também ser testados a nível organizacional,
+pesquisar e fornecer insights acionáveis a partir de uma perspectiva de recursos humanos. Embora a validade de critério tenha sido testada na presença de covariáveis como idade e tempo de serviço na atualidade
+pesquisa, pode ser fortalecida por meio de estudos experimentais de comportamentos reais dos funcionários frente a pares de diferentes
+idades, e através de múltiplos métodos de coleta de dados, tais como observação ou experiência de amostragem de
+o presente estudo teve como foco o autorrelato.
+
+Valeria a pena explorar se as pontuações do WICS melhoraram após a
+o ipans foi submetido a uma intervenção educativa, como a formação em consciência intergeracional, ou
+executou um programa de tutoria formal; programas deste tipo devem ser mais eficazes do que “kits de ferramentas geracionais”
+que enfatizam as diferenças geracionais, reforçando assim estereótipos (Joshi et al., 2011; Thomas et al., 2014).
+Conclusão
+Uma grande geração de trabalhadores mais jovens está agora a entrar na mão-de-obra, produzindo locais de trabalho onde três ou quatro
+gerações podem trabalhar lado a lado. Esta confluência de múltiplas perspectivas, experiências, formas de comunicação,
+INTERGERACIONAL DE TRABALHO CLIMÁTICO 145
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize.
+
+Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+e visões de mundo poderiam resultar na estereotipagem de outgroups, e esses outgroups poderiam ser facilmente baseados na idade. Como
+com outras formas de estereotipagem e preconceito, o ageísmo leva a mal-entendidos e pior desempenho no trabalho. Do ponto de vista organizacional e pessoal, é importante que o clima de trabalho seja positivo para todos
+Idades de empregados. Determinar a qualidade do clima intergeracional de um local de trabalho requer uma medição válida
+ferramenta, e até agora, não existe tal ferramenta. Ao construir uma escala que mede cinco componentes diferentes da idade
+relacionada à dinâmica no local de trabalho, a presente pesquisa introduziu tal ferramenta e forneceu evidências iniciais de
+sua confiabilidade e validade de medição.
+
+Agradecimentos
+Gostaríamos de agradecer a numerosos revisores anônimos por seu feedback construtivo e útil, Mather Life-
+Ways Institute on Aging for supporting Studies 1 e 2, e Shenandoah University for supporting Study 3 com
+Um Bolsa de Desenvolvimento da Faculdade. Saher Selod, Rich Shank, Dawn Lehman, Linda Hollinger-Smith e Mary Sullivan
+foram inestimáveis no desenvolvimento e validação do WICS. Disclaimer
+Esta pesquisa originou-se como parte da tese de doutorado do primeiro autor da Universidade Loyola de Chicago. Por...
+as ações dos estudos 1 e 2 foram apresentadas na forma de cartazes na 23a reunião anual da Associação de Psicolog
+Ciência ical. Biografias dos autores
+Scott P. King recebeu seu PhD em psicologia social pela Universidade de Loyola Chicago. Ele é atualmente um associado
+professor de psicologia na Universidade Shenandoah.
+
+Suas especialidades de pesquisa incluem dinâmica geracional, o assim-
+psicologia social do envelhecimento, pedagogia da psicologia e mídia social.
+Fred B. Bryan recebeu seu doutorado em psicologia social pela Northwestern University. Ele é atualmente professor de
+psicologia na Universidade de Loyola Chicago. Suas especialidades de pesquisa incluem personalidade, saboreando, e emo-
+Regulamentação nacional. Ele também é especializado em métodos quantitativos multivariados, incluindo psicometria, equa-
+modelação e análise de árvore de classificação. Referências
+Abrams, D., Eilola, T., & Swift, H. (2009). Atitudes à idade na Grã-Bretanha 2004-08. Relatório do Departamento de Trabalho e Pensões
+(Relatório de investigação n.° 599). Sheffield, Reino Unido: Coroa. Retirado da pesquisa.dwp.gov.uk/asd/asd5/rports2009-2010/rrep599.pdf
+Abrams, D., Russell, P. S., Vauclair, C.-M., & Swift, H. (2011).
+
+Ageismo na Europa: Resultados do Inquérito Social Europeu. A
+Relatório da EURAGE (Grupo Europeu de Investigação sobre as Atitudes para com a Idade). Kent, Reino Unido: Idade Reino Unido. Retirado de http://www. ageuk.org.uk/search1/?keyword=%22ageism+in+Europe%22&nation=ageuk_en-GB
+Allen, T. D., Eby, L. T., Poteet, M. L., Lentz, E., & Lima, L. (2004). Benefícios de carreira associados à orientação para o protegido: A
+metanálise. Jornal de Psicologia Aplicada, 89, 127–136. Allport, G. W. (1954). A natureza do preconceito. Cambridge, MA: Addison-Wesley. Aosved, A. C., Long, P. J., & Voller, E. K. (2009). Medir o sexismo, o racismo, o preconceito sexual, o envelhecimento, o classismo e os religiosos
+intolerância: Medida de Esquema Intolerante. Revista de Psicologia Social Aplicada, 39, 2321–2354. 146 S. P. REI E F. B. BRYANT
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize.
+
+Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+Avolio, B. J., & Barrett, G. J. (1987). Efeitos da idade estereotipagem em uma entrevista simulada. Psicologia e Envelhecimento, 2,5 6–63. == Ligações externas == Exame das percepções positivas e negativas dos idosos
+Trabalhadores: Uma meta-análise. Os Diários de Gerontologia. Série B, Ciências Psicológicas e Sociais , 66,
+687–698. Baltes, B. B., Zhdanova, L. S., & Parker, C. P. (2009). Clima psicológico: Uma comparação de organização e individual
+referências de nível. Relações Humanas, 62, 669–700. Bellingham, R. (2004). WELCOA pesquisa de satisfação no trabalho. Recuperado em http://www.welcoa.org/freeresources/pdf/
+job_satisfaction_survey.pdf
+Bendrick, M., Brown, L. E., & Wall, K. (1999). Sem pé na porta. Um estudo experimental sobre a discriminação no emprego
+Trabalhadores mais velhos. Journal of Aging & Social Policy, 10(4), 5–23. Bentler, P. M. (1990).
+
+Índices comparativos de ajuste em modelos estruturais. Boletim Psicológico, 107, 238–246.
+Bentler, P. M., & Bonett, D. G. (1980). Testes de significância e bondade de ajuste na análise de estruturas de covariância. Psicolog...
+ICA Bulletin, 88, 588-606. Berinsky, A. J., Huber, G. A., & Lenz, G. S. (2010). Usando o Mechanical Turk como ferramenta de recrutamento de sujeitos para re-
+Procura. Retirado de http://qipsr.as.uky.edu/sites/default/ arquivos/Berinsky.Usando%20Mecânica%20Turk%20as%20a%
+20Sujeito%20Recrutamento%20Ferramenta%20para%20Experimental%20Pesquisa.pdf
+Boehm, S. A., & Kunze, F. (2015). Diversidade etária e clima etário no local de trabalho. Em P. M. Bal, D. T. A. M. Kooij, & D. M. Rousseau (Eds.), trabalhadores em idade activa e a relação empregadora (pp. 33–55). Nova Iorque, NY: Springer. Boehm, S. A., Kunze, F., & Bruch, H. (2013).
+
+Destaque para o clima idade-diversidade: O impacto das práticas de RH inclusivas na idade
+Resultados a nível da empresa. Psicologia do Pessoal, 00,1 –38.
+Boehm, S. A., Schröder, H. S., & Kunze, F. (2013). Gestão comparativa da idade: perspectivas teóricas e impli-
+cations. Em J. Field, R. J. Burke, & C. L. Cooper (Eds.), o manual SAGE de envelhecimento, trabalho e sociedade (pp. 211-237). Perda
+Angeles: Publicações SAGE. Bollen, K. A. (1989). Equações estruturais com variáveis latentes. Wiley. Bousfield, C., & Hutchinson, P. (2010). Contato, ansiedade e atitudes e intenções comportamentais dos jovens
+idosos. Gerontologia Educacional, 36, 451–466. Brewer, M. (1996). Quando os estereótipos levam à estereotipagem: O uso de estereótipos na percepção da pessoa. Em C. N. Macrae, C. Stangor, & M. Hewstone (Eds). Nova Iorque: Guilford Press. Britton, J.
+
+O., & Thomas, K. R. (1973). Idade e sexo como variáveis de emprego: Vistas de entrevistadores de serviços de emprego. Journal of Employment Counseling, 10(4), 180-186. == Ligações externas == Avaliar a validade da medida. Em L. G. Grimm, & P. R. Yarnold (Eds.),Lendo e entendendo
+A Comissão adoptou uma proposta de directiva relativa à aproximação das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios. <br clear=left>== Ligações externas == Bryant, F. B., King, S. P., & Smart, C. M. (2007). Estratégias estatísticas multivariadas para validação de construtos em psicol positivo
+Ogy. Em A. D. Ong, & M. H. M. van Dulmen (Eds.), manual Oxford de métodos em psicologia positiva (pp. 61–82). Novo
+== Ligações externas == Bryant, F. B., & Satorra, A. (2012). Princípios e prática de diferentes testes qui-quadrado escalados. Modelação de Equação Estrutural,
+Buhrmester, M., Kwang, T., & Gosling, S. D. (2011).
+
+Turco Mecânico da Amazônia: Uma nova fonte de barato, mas alta...
+qualidade, dados? Perspectivas sobre a Ciência Psicológica, 6,3 –5.
+Bureau of Labor Statistics (2012). Taxas de participação da força de trabalho civil por idade, sexo, raça e etnia, 1990; 2000, 2010 e
+Projeções de emprego. Retirado de http://www.bls.gov/emp/ep_table_303.htm
+Cappelli, P., & Novelli, B. (2010). Gestão do trabalhador idoso: Como se preparar para a nova ordem organizacional. Boston:
+Harvard Business Press. Cassie, S. (2006. 28 de Julho). Evitando o estresse da Geração porquê. Questões de Gestão. Retirado do endereço http://www.management-
+questions.com/2006/8/8/opinion/evoiding-the-stress-of-generation-why.asp
+Chandler, J., Mueller, P., & Paolacci, G. (2014). Nonnaivete entre Amazon Mechanical Trabalhadores turcos: Consequências e
+soluções para pesquisadores comportamentais. Pesquisa de Comportamento Métodos, 46, 112-130. Cereja, K.
+
+E., & Palmore, E. (2008). Relativo à Avaliação dos Idosos (ROPE): Uma medida de idade auto-referida. Educa...
+Gerontologia nacional, 34, 849–861. Clark, L. A., & Watson, D. (1995). Validade construtiva: Questões básicas no desenvolvimento de escala objetiva. Avaliação Psicológica,
+== Ligações externas == Projeções do tamanho e composição da população americana: 2014 a 2060. Pop atual
+Relatórios de ulação, P25-1143. <br clear=left>== Ligações externas == Retirado do endereço http://www.census.gov/content/dam/Cen-
+sus/biblioteca/publicações/2015/demo/p25-1143.pdf
+Comrey, A. L. (1988). Métodos fatorial-analíticos de desenvolvimento de escala em personalidade e psicologia clínica. Jornal de Consulta...
+ing e Psicologia Clínica, 56, 754–761. INTERGERACIONAL DE TRABALHO CLIMATE 147
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize.
+
+Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+Craig, C. A., Allen, M. W., Reid, M. F., Riemenschneider, C. K., & Armstrong, D. (2012). O impacto da orientação profissional e
+tutoria psicossocial sobre comprometimento organizacional afetivo, envolvimento no trabalho e intenção de rotatividade. Administração &
+== Ligações externas == Validade de constructo em testes psicológicos. Psychometrika, 16, 297–334. Avaliando o Turco Mecânico da Amazônia como ferramenta experimental
+Investigação comportamental. PLos One, 8(3 e57410. doi:10/1371/journal.pone.00574110). Cuddy, A. J. C., & Fiske, S. T. (2002). Doddering, mas caro: Processo, conteúdo e função em estereotipagem de pessoas mais velhas. In
+T. Nelson (Ed.),Ageismo: Estereotipagem e preconceito contra pessoas idosas(3-26), Cambridge, Massachusetts: MIT Imprensa. De Meulenaere, K., Boone, C., & Buyl, T. (2016).
+
+Desvendando o impacto da diversidade etária da força de trabalho na produtividade do trabalho: A
+O papel moderador da dimensão da empresa e da segurança do emprego. Jornal de Comportamento Organizacional, 37, 193–212.
+Dencker, J. C., Joshi, A., & Martocchio, J. J. (2008). Para um quadro teórico que liga as memórias geracionais
+atitudes e comportamentos no local de trabalho. DeVellis, R. F. (2003). Desenvolvimento da escala: Teoria e aplicações(2nd ed.,, ). Thousand Oaks, CA: Sage. DiRomualdo, T. (14 de agosto de 2006). Geezers, grungers, gen-Xers e geeks - Um olhar para o conflito geracional do local de trabalho. Wisconsin Technology Network. Retirado de http://wistechnology.com/artigos/3224/
+Dovidio, J. F., Gaertner, S. L., & Kawakami, K. (2003). Contato intergrupo: O passado, o presente e o futuro. Processos de Grupo &
+Relações intergrupos, 6,5 – 21. Duncan, C., & Loretto, W. (2004). Nunca a idade certa?
+
+Sexo e discriminação baseada na idade no emprego. Trabalho de género e
+Organização, 11,9 5,115.
+== Ligações externas == The Age Wave: Como a tendência mais importante do nosso tempo pode mudar o seu futuro. Novo
+York: Bantam Books. Eagly, A. H., & Chaiken, S. (1998). Estrutura e função da atitude. Em D. Gilbert, S. Fiske, & G. Lindzey (Eds.),O manual
+Nova Iorque: McGraw-Hill. Espinoza, C., Ukleja, M., & Rusch, C. (2010). Gerenciando os milênios: Descubra as competências fundamentais para a gestão de hoje
+mão de obra. Nova Iorque: John Wiley & Sons. Finney, S. J., & DiStefano, C. (2006). Dados não normais e categóricos na modelagem de equações estruturais. Em G. R. Hancock, & R. O. Mueller (Eds). Greenwich, CT: Publicação da Era da Informação. Fraboni, M., Saltstone, R., & Hughes, S. (1990).
+
+A Escala de Fraboni do envelhecimento (FSA): Uma tentativa de uma medida mais precisa de
+envelhecimento. Canadian Journal on Aging, 9,5 6–66. Fritzsche, B., & Marcus, J. (2013). O desconto senior: Biases contra os cambistas de carreira mais velhos. Jornal de Psicol Social Aplicado
+ogy, 43, 350–362. Gaertner, S. L., & Dovidio, J. F. (2000). Reduzir o preconceito intergrupos: O modelo de identidade comum do grupo. Filadélfia:
+Psicologia Imprensa. Gaertner, S. L., Dovidio, J. F., & Bachman, B. A. (2001). Viés raciais nas organizações: O papel dos processos grupais em suas causas e
+curas. Em M. E. Turner (Ed.), Grupos no trabalho: Teoria e pesquisa(pp. 415–444). Mahwah, NJ: Lawrence Erlbaum Associates. Green, S. B., Akey, T. M., Fleming, K. K., Hershberger, S. L., & Marquis, J. G. (1997).
+
+Efeito do número de pontos de escala sobre
+índices de ajuste qui-quadrado na análise fatorial confirmatória. Equação estrutural Modelação: A Multidisciplinar Journal, 4, 108–120.
+Gringart, E., Helmes, E., & Speelman, C. (2013). Desenvolvimento de uma medida de atitudes estereotipadas em relação aos trabalhadores mais velhos. Psicólogo Australiano, 48 anos, 110 anos e 118 anos. Haefner, J. R. (1977). Raça, idade, sexo e competência como fatores na seleção do empregador dos desfavorecidos. Jornal de Aplicado
+Psychology, 62, 199–202. Análise de dados multivariada(5a ed.,, ). Upper Saddle River, NJ:
+Prentice Hall. == Ligações externas == Expectativas de comunicação com subtipos positivos e negativos de idosos
+adultos. Revista Internacional de Envelhecimento e Desenvolvimento Humano, 47,1 1–33. Hess, T. M., Auman, C., Colcombe, S. J., & Rahhal, T. A. (2003).
+
+O impacto da ameaça estereotipada nas diferenças de idade na memória
+desempenho. Revistas de Gerontologia. Série B, Ciências Psicológicas e Ciências Sociais, 58,3 –11. Horwitz, S. K., & Horwitz, I. B. (2007). Os efeitos da diversidade da equipe nos resultados da equipe: Uma revisão meta-analítica da equipa demog...
+Raphy. Journal of Management, 33(6), 987–1015. Iweins, C., Desmette, D., Yzerbyt, V., & Stinglhamber, F. (2013). Ageismo no trabalho: O impacto do contacto intergeracional e
+perspectiva multi-idade organizacional. Revista Europeia de Psicologia do Trabalho e da Organização, 22, 331-346. Jöreskog, K. G. (1990). Novos desenvolvimentos no LISREL: Análise de variáveis ordinais utilizando correlações policóricas e ponderadas
+menos quadrados. == Ver também ==*Site oficial Gerações em organizações. Pesquisa em Comportamento Organizacional, 31, 177-205. Joshi, A., Dencker, J.
+
+C., Franz, G., & Martocchio, J. J. (2010). Desembalando identidades geracionais nas organizações. Academia de
+Revisão de Gestão, 35, 392–414. Kalavar, J. M. (2001). Examinando o envelhecimento: Os estudantes universitários masculinos e femininos diferem? Gerontologia Educacional, 27, 507-513. 148 S. P. REI E F. B. BRYANT
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+== Ligações externas == Atitudes em relação aos mais jovens e idosos: Uma atualização
+revisão meta-analítica. Jornal de Questões Sociais, 61, 241–266. == Ligações externas == Atitudes para com os idosos. Em T. Nelson (Ed.),Ageísmo: Stereotipagem e preconceito
+contra pessoas idosas(pp. 129–151). Universidade de Cambridge, MA: MIT Imprensa. Kraimer, M. L., Seibert, S. E., Wayne, S. J., Liden, R. C., & Bravo, J. (2011). Antecedentes e resultados da
+porto de desenvolvimento: O papel crítico das oportunidades de carreira. ==Bibliografia====Ligações externas== Investigação sobre a diversidade etária dos trabalhadores: Tendências atuais e direções futuras de pesquisa. Em J. Field,
+R. J. Burke, & C. L. Cooper (Eds.), o manual SAGE de envelhecimento, trabalho e sociedade (pp. 41–59). Los Angeles: Publicações SAGE. Kunze, F., & Boehm, S. A.
+
+(2015). Diversidade etária e trabalho em equipe global: Uma agenda futura para pesquisadores e profissionais. Em L. M. Finkelstein, D. M. Truxillo, F. Fracaroli, & R. Kanfer (Eds.), Enfrentando os desafios de uma mão-de-obra multi-idade: Um uso...
+abordagem inspirada(pp. 27–49). Routledge. Kunze, F., Boehm, S. A., & Bruch, H. (2011). Diversidade etária, discriminação etária
+estudo organizacional. Jornal de Comportamento Organizacional, 32, 264-290. Kunze, F., Boehm, S. A., & Bruch, H. (2013). Consequências do desempenho organizacional da diversidade etária: Inspeccionar o papel de
+Políticas de RH favoráveis à diversidade e estereótipos de idade negativos dos principais gestores. Journal of Management Studies, 50, 413–442. Doi:
+10.1111/joms.12016. Larson, M. (Agosto de 2008). Pesquisa revela alarmante falta de interação geracional no local de trabalho. Gestão da Força de Trabalho.
+
+Recuperado de http://www.workforce.com/archive/feature/25/68/23/index.php
+Levy, B. R. (1996). Melhorar a memória na velhice por auto-estereotipagem implícita. Jornal de Personalidade e Psicologia Social,
+71, 1092–1107. == Ligações externas == Escrever à mão como reflexo de auto-estereótipos de envelhecimento. Revista de Psiquiatria Geriátrica, 33,8 1–94. == Ligações externas == A mente importa: Efeitos cognitivos e físicos dos auto-estereótipos de envelhecimento. As Revistas de Gerontologia Série B:
+Psicológico Ciências e Ciências Sociais, 58, 203-211. Levy, B. R., Ashman, O., & Dror, I. (1999). Ser ou não ser: Os efeitos do envelhecimento auto-estereótipos na vontade de viver. Ômega:
+Jornal de Morte e Morte, 40, 409-420. Levy, B. R., Slade, M. D., & Gill, T. (2006). O declínio auditivo predito pelos estereótipos da idade dos idosos. As Revistas de Gerontologia
+Série B: Psicológico Ciências e Ciências Sociais, 61,8 2–87. Levy, B.
+
+R., Slade, M. D., Kunkel, S., & Kasl, S. V. (2002). A longevidade aumentou por autopercepção positiva do envelhecimento. Jornal de
+Personalidade e Psicologia Social, 83, 261–270. Loevinger, J. (1957). Testes objetivos como instrumentos da teoria psicológica. Relatórios Psicológicos, 3, 635-694. Lyons, S., & Kuron, L. (2014). Diferenças de gerações no local de trabalho: Uma revisão das provas e instruções para o futuro
+investigação. Journal of Organizational Behavior, 35(S1), S139–S157. Meister, J. C., & Willyerd, K. (2010, maio). Mentorando Millenials. Revisão de Negócios de Harvard. Retirado de https://hbr.org/
+2010/05/mentoring-milennials
+Murphy, W. M. (2012). Orientação inversa no trabalho: Promover a aprendizagem intergeracional e o desenvolvimento de líderes milenários. Gestão de Recursos Humanos, 51, 549-574. Nelson, T. (2002). Prefácio. Em T. Nelson (Ed.), Ageismo: Stereotipagem e preconceito contra as pessoas mais velhas (pp.
+
+ix–xiv).
+Cambridge, Massachusetts: MIT Imprensa. Ng, T. W. H., & Feldman, D. C. (2012). Avaliando seis estereótipos comuns sobre trabalhadores mais velhos com dados meta-analíticos. ==Bibliografia====Ligações externas== Uma juventude perturbada? O envelhecimento e suas potenciais raízes intergeracionais. Psicológico
+Boletim, 138, 982–997. Norte, M. S., & Fiske, S. T. (2013). Escala prescritiva de envelhecimento intergeracional: Sucessão, Identidade e Consumo
+(SIC). Avaliação Psicológica, 25, 706-713. Nunnally, J. C. (1978). Teoria psicométrica(2nd ed., ). Pace, C. R., & Kuh, G. D. (1998). Questionário de Experiências de Estudantes Universitários (4.a ed.). Bloomington, Indiana: Indiana
+Universidade. Retirada de http://cseq.iub.edu/pdf/cseq_fulle.pdf. Palmore, E. (1972). Gerontofobia versus envelhecimento. O Gerontologista, 12, 213. Palmore, E.
+
+(1999). Ageismo: Negativo e positivo. Springer. Perry, E. L., Hanvongse, A., & Casoinic, D. A. (2013). Justificando a existência de estereótipos geracionais: Uma literatura
+revisão e estudo exploratório. Em J. Field, R. J. Burke, & C. L. Cooper (Eds.), o manual SAGE de envelhecimento, trabalho e sociedade
+(pp. 416–442). Los Angeles: Publicações SAGE. Posthuma, R. A., & Campion, M. A. (2009). estereótipos da idade no local de trabalho: estereótipos comuns, moderadores e futuro
+Direcção de pesquisa? Journal of Management, 35, 158–188. Posthuma, R. A., & Guerrero, L. (2013). estereótipos de idade no local de trabalho: multidimensionalidade, aplicações transculturais, e
+instruções para futuras pesquisas. Em J. Field, R. J. Burke, & C. L. Cooper (Eds.), o manual SAGE de envelhecimento, trabalho e sociedade
+(pp. 250–265). Los Angeles: Publicações SAGE.
+
+INTERGERACIONAL DE TRABALHO CLIMATE 149
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+== Ligações externas == Assédio e discriminação no local de trabalho. Em J. C. Thomas, & M. Hersen (Eds.),
+Manual de saúde mental no local de trabalho(pp. 413-436). Mil Carvalhos, CA: Sage Publications. Ramaswami, A., & Dreher, G. F. (2007). Os benefícios associados às relações de orientação no local de trabalho. Em T. D. Allen, & L. T. Eby (Eds.), o manual de Blackwell de tutoria: Uma abordagem de múltiplas perspectivas(pp. 211–232). Malden, MA: Blackwell
+Publicação. Reichheld, F. F. (1996). O efeito da lealdade. Cambridge, MA: Harvard Business School Imprensa. Reise, S. P., Waller, N. G., & Comrey, A. L. (2000). Análise fatorial e revisão de escala. Avaliação Psicológica, 12, 287-297. Rosen, B., & Jerdee, T. H. (1976). A natureza dos estereótipos de idade relacionados com o trabalho. Jornal de Psicologia Aplicada, 61, 180–183. Rosencranz, H. A., & McNevin, T. E. (1969).
+
+Análise fatorial das atitudes em relação aos idosos. O Gerontologista, 9,5 5–59.
+Rudolph, C. W., & Zacher, H. (2015). Percepções e conflitos intergeracionais no trabalho multi-idade e multi-geracional
+Rongments. Em L. M. Finkelstein, D. M. Truxillo, F. Fracaroli, & R. Kanfer (Eds.), Enfrentando os desafios de uma multi-idade
+Mão-de-obra: Uma abordagem inspirada no uso(pp. 253–282). Routledge. Rupp, D. E., Vodanovich, S. J., & Crede, M. (2005). A natureza multidimensional do ageismo: validade construct e dif-
+referências. The Journal of Social Psychology, 145, 335–362. A língua oficial nesta comuna é o Alemão. Patrocinando o velho: Como os adultos mais jovens e idosos respondem à conversa do bebê
+O asilo? Revista Internacional de Envelhecimento e Desenvolvimento Humano, 39,2 1–32. Satorra, A., & Bentler, P. M. (2001).
+
+Uma estatística do teste qui-quadrado de diferença escalada para análise da estrutura do momento. Psychometrika,
+66, 507-514.
+Administração da Segurança Social. (2008, 12 de fevereiro). O primeiro bebê boomer da nação recebe seu primeiro benefício previdenciário. Segurança Social Online. Retirada do sítio http://www.socialsecurity.gov/pressoffice/pr/babyboomer-firstcheck-pr.htm
+Steele, C. M. & Aronson, J. (1995). Ameaça estereotípica e o desempenho de teste intelectual de afro-americanos. Jornal de
+Personalidade e Psicologia Social, 69(5), 797–811. Atitudes à idade na Grã-Bretanha 2010/11. Relatório do Departamento de Trabalho e Pensões do Interior
+Pesquisa No 7. Sheffield, Reino Unido: Crown. Retirado da pesquisa.dwp.gov.uk/asd/asd5/ih2011-2012/ihr7.pdf
+Terry K. (2002). O boom do bebê torna-se o boom mais velho. Gerenciado Executivo de Saúde, 18 de setembro de 2002.
+
+Recuperado de
+http://managedhealthcareexecutive.modernmedicine.com/mhe/Healthcare+Spending/The-baby-boom-becomes-the-elder-
+boom/ArtigoStandard/Artigo/Detail/135513.
+Thomas, R., Hardy, C., Cutcher, L., & Ainsworth, S. (2014). O que a idade tem a ver com isso? Na análise crítica da idade e
+organizações. Estudos Organizacionais, 35, 1569-1584. Twenge, J. M., Campbell, S. M., Hoffman, B. R., & Lance, C. E. (2010). Diferenças geracionais nos valores de trabalho: Lazer e
+valores extrínsecos crescentes, valores sociais e intrínsecos diminuindo. ==Bibliografia====Ligações externas== Diversidade de grupos de trabalho. Revisão Anual de Psicologia, 58, 515–541. == Ligações externas == Combater a discriminação etária no local de trabalho. Pesquisa Experimental do Envelhecimento, 25, 367-377.
+
+Apêndice: Subescalas e itens WICS
+* = pontuação inversa
+^ = modificação da rubrica FSA
+Falta de Estereótipos Geracionais (LGS)
+LGS1. Os colegas fora da minha geração não estão interessados em fazer amigos fora da sua geração.*^
+LGS2. Os colegas fora da minha geração queixam-se mais do que os colegas da minha idade.
+LGS3. Colegas de trabalho fora da minha geração geralmente falam sobre coisas que não me interessam*
+LGS4. Colegas de trabalho fora da minha geração tendem a trabalhar de forma diferente do que os colegas da minha idade*
+Afeto Intergeracional Positivo (PIA)
+PIA1. Sinto-me confortável quando colegas de trabalho fora da minha geração tentam conversar comigo.^
+PIA2. Gosto de interagir com colegas de diferentes gerações.^
+150 S. P. KING E F. B. B. BRYANT
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize.
+
+Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
+
+PIA3. Meus colegas de trabalho fora da minha geração são indivíduos interessantes e únicos.^
+PIA4. As pessoas trabalham melhor quando trabalham com outros da mesma idade*
+Contacto Intergeracional (IC)
+IC1. Quantas vezes você conversa com colegas de trabalho fora da sua geração? IC2. Quantas vezes você tem conversas com colegas de trabalho fora da sua geração relacionadas com outras coisas que não
+Trabalho? IC3. Quantas vezes falas com colegas de trabalho fora da tua geração sobre as tuas vidas pessoais? IC4. Com que frequência você come refeições com colegas de trabalho fora da sua geração durante o dia de trabalho? Inclusão Geracional no Local de Trabalho (WGI)
+WGI1. Acredito que meu ambiente de trabalho é saudável para pessoas de todas as idades. WGI2. Trabalhadores de todas as idades são respeitados no meu local de trabalho. WGI3. Sou capaz de comunicar eficazmente com trabalhadores de diferentes gerações. WGI4.
+
+Trabalhar com colegas de diferentes idades aumenta a qualidade da minha vida profissional.
+Retenção intergeracional no local de trabalho (WIR)
+WIR1. Os meus colegas de trabalho fazem os trabalhadores mais velhos sentirem que devem reformar-se. *
+WIR2. Sinto pressão dos trabalhadores mais jovens para desistir. *
+WIR3. Sinto pressão dos trabalhadores mais velhos para desistir. *
+WIR4. No meu local de trabalho, os trabalhadores jovens qualificados tendem a ser negligenciados para promoções. *
+INTERGERACIONAL DE TRABALHO CLIMATE 151
+Copyright © 2016 John Wiley & Sons, Ltd. J. Organize. Behav.38, 124–151 (2017)
+DOI: 10.1002/trabalho
+10991379, 2017, 1, Dados de https://onlinelibrary.wiley.com/doi/10.1002/job.2118 pela Universidade do Minho, Wiley Online Library em [26/03/2025]. Veja os Termos e Condições (https://onlinelibrary.wiley.com/terms-and-conditions) em Wiley Online Library para regras de uso; Artigos de OA são regidos pela Licença Creative Commons aplicável
